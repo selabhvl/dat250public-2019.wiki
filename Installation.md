@@ -6,7 +6,7 @@ This page explains how to install and validate the software development environm
 
 We will use Git for distribution and sharing of code and Projects. You will therefore have:
 
-- create a Github account
+- create a Github account https://github.com/
 
 - Install Git: You can find your distribution [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
