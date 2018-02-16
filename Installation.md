@@ -63,10 +63,12 @@ We can also check what Git thinks a specific key’s value is by typing git conf
 
  Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information. 
 
-
 **Apache Maven requires Java to be installed. By default, Java is not available in Ubuntu's repository**. 
 
+
 ### Java and Maven in Ubuntu
+
+#### Java
 
 Add the Oracle Java PPA to Apt with the following command:
 
@@ -86,11 +88,11 @@ Verify the Java version by running the following command:
 
 We will get something like this:
 
-`java version "1.8.0_161"`
+> java version "1.8.0_161"
 
-`Java(TM) SE Runtime Environment (build 1.8.0_91-b14)`
+> Java(TM) SE Runtime Environment (build 1.8.0_91-b14)
 
-`Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)`
+> Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
 
 The last thing is to register the `JAVA_HOME` environment variable is set and points to our JDK installation:
  
@@ -114,17 +116,65 @@ The last thing is to register the `JAVA_HOME` environment variable is set and po
 
      `$  echo $JAVA_HOME`
 
+#### Maven
+Now Java is installed, so we can proceed with the Maven installation.
 
+Visit the page https://maven.apache.org/download.cgi and download the `apache-maven-3.5.2-bin.zip` file and extract it.
 
+Rename the extracted folder from `apache-maven-3.5.2` to `maven`.
 
+Next, we will need to setup the environment variables such as `M2_HOME`, `M2`, `MAVEN_OPTS`, and `PATH`. We can do this by creating a `mavenenv.sh` file inside of the `/etc/profile.d/` directory.
 
-Now Java in installed, so we can proceed with the Maven installation.
-Visit the page https://maven.apache.org/download.cgi and download the "apache-maven-3.5.2-bin.tar.gz" file
+`$  sudo nano /etc/profile.d/mavenenv.sh`
 
+Add the following lines:
+
+`export M2_HOME=/opt/maven`
+
+`export PATH=${M2_HOME}/bin:${PATH}`
+
+Save and close the file, update its permissions, then load the environment variables with the following command:
+
+`$  sudo chmod +x /etc/profile.d/mavenenv.sh`
+
+`$  sudo source /etc/profile.d/mavenenv.sh`
+
+Once everything has been successfully configured, check the version of the Apache Maven.
+
+`$  mvn --version`
+
+We should see the something similar to this output:
+
+> Apache Maven 3.3.9 (bb52d8502b132ec0a5a3f4c09453c07478323dc5; 2015-11-10T22:11:47+05:30)
+
+> Maven home: /opt/maven
+
+> Java version: 1.8.0_101, vendor: Oracle Corporation
+
+> Java home: /usr/lib/jvm/java-8-oracle/jre
+
+> Default locale: en_US, platform encoding: ANSI_X3.4-1968
+
+> OS name: "linux", version: "3.13.0-32-generic", arch: "amd64", family: "unix"
 
 
 ### Windows
 
+#### Java
+
+To get the Java JDK version go to http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html.
+We will work with the "Java SE Development Kit 8u161" distribution, Accept License Agreement and download it.
+Follow the steps to install it. It is recommended to keep the default path.
+
+Once it is properly installed, we need to set the environment variable.
+
+Press WinKey + Pause or navigate "Control Panel" > "System and Security" > "System".
+
+Click on "Advanced system settings", "Advanced tab", "Environment Variables".
+
+Create a new variable as it is described in the image below. **Be sure to put the correct url, with the installation we did previously**.
+
+![Creating Java system variable](https://imgur.com/a/pyCi3)
 
 ## Integrated Development Environment: Eclipse
 
