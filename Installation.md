@@ -9,7 +9,8 @@ We will use Git for distribution and sharing of code and Projects. You will ther
 - create a Github account https://github.com/
 
 - Install Git: You can easily install Git by following the next steps:
-    *For Ubuntu run the next command in the console: ` # apt-get install git ` 
+   
+   *For Ubuntu run the next command in the console: ` # apt-get install git ` 
 
 
 
