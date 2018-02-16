@@ -26,6 +26,7 @@ We will use Git for distribution and sharing of code and Projects. We will there
 ### Windows
 
 The most official build is available for download on the Git website. Go to https://git-scm.com/download/win to get our Windows version.
+
 Follow the steps to get the installation completed. Once we finish, we might restart just in case. 
 The installation includes a command line version of Git as well as the GUI.
 
@@ -330,6 +331,12 @@ We should get a similar result like:
 > OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
 
 ## Integrated Development Environment: Eclipse
+
+Eclipse provides tools for Java developers creating Java EE and Web applications, including a Java IDE, tools for Java EE, JPA, JSF, Mylyn, EGit and others.
+
+For this course we will use the Eclipse Oxygen version of the Eclipse IDE for Java EE Developers. It can be downloaded from the [official Eclipse IDE Downloads](https://www.eclipse.org/downloads/eclipse-packages/). Just click in `Eclipse IDE for Java EE Developers` and in the redirected page we will find our distribution at the right side of the page.
+
+Extract it in the folder we want to have Eclipse.
 
 ## Java EE Application Server: Glassfish
 
