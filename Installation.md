@@ -8,9 +8,11 @@ We will use Git for distribution and sharing of code and Projects. You will ther
 
 - create a Github account https://github.com/
 
-- Install Git: You can find your distribution [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- Install Git: You can easily install Git by following the next steps:
+    *For Ubuntu run the next command in the console: ` # apt-get install git ` 
 
-- Install a git client
+
+
 
 ## Build system: Maven
 
