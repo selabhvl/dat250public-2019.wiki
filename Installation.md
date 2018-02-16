@@ -2,6 +2,7 @@
 
 This page explains how to install and validate the software development environment required for the JAVA EE part of the course.
 
+_Note: The dollar symbol is used to express that the following text is a bash command_
 ## Version Control: Git
 
 We will use Git for distribution and sharing of code and Projects. We will therefore have:
@@ -119,7 +120,7 @@ The last thing is to register the `JAVA_HOME` environment variable is set and po
 #### Maven
 Now Java is installed, so we can proceed with the Maven installation.
 
-Visit the page https://maven.apache.org/download.cgi and download the `apache-maven-3.5.2-bin.zip` file and extract it.
+Visit the page [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.2-bin.zip` file and extract it.
 
 Rename the extracted folder from `apache-maven-3.5.2` to `maven`.
 
@@ -162,7 +163,7 @@ We should see the something similar to this output:
 
 #### Java
 
-To get the Java JDK version go to http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html.
+To get the Java JDK version go to [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 We will work with the "Java SE Development Kit 8u161" distribution, Accept License Agreement and download it.
 Follow the steps to install it. It is recommended to keep the default path.
 
@@ -174,7 +175,159 @@ Click on "Advanced system settings", "Advanced tab", "Environment Variables".
 
 Create a new variable as it is described in the image below. **Be sure to put the correct url, with the installation we did previously**.
 
-![Creating Java system variable](https://imgur.com/a/pyCi3)
+![There was an error with the image](https://i.imgur.com/Abkiv5r.png "Creating Java system variable")
+
+Also we need to update the `PATH`, click edit and append `%JAVA_HOME\bin` to the end (see image below).
+
+![There was an error with the image](https://i.imgur.com/HJwf6s7.png "Adding to the PATH")
+
+#### Maven
+
+Visit the page [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.2-bin.zip` file and extract it. Unzip it to the folder you want to install Maven.
+
+We recommend to unzip to this folder – C:\Program Files\Apache\maven
+
+As we did for Java, we also need to set both `M2_HOME` and `MAVEN_HOME` variables in the Windows environment, and point it to the Maven folder.
+
+We can see the two steps in the next two images.
+
+![There was an error with the image](https://i.imgur.com/Fsp3pdI.png "Creating Maven system variables")
+
+![There was an error with the image](https://i.imgur.com/Q68OIlU.png "Adding to the PATH")
+
+Reboot and check that the installation succeded by run Java and Maven commands with the Windows terminal:
+
+`$  java -version`
+
+> java version "1.8.0_161"
+
+> Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
+
+> Java HotSpot(TM) Client VM (build 25.161-b12, mixed mode, sharing)
+
+`$  mvn - version`
+
+>Apache Maven 3.5.2
+
+> Maven home: C:\Program Files\Apache\maven\apache-maven-3.5.2\bin\..
+
+> Java version: 1.8.0_161, vendor: Oracle Corporation
+
+> Java home: C:\Program Files\Java\jdk1.8.0_161\jre
+
+> Default locale: es_ES, platform encoding: Cp1252
+
+> OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+
+If the results are similar it means that both Java and Maven were succesfully installed.
+
+### Mac
+
+#### Java
+
+To get the Java JDK version go to [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+We will work with the "Java SE Development Kit 8u161" distribution, Accept License Agreement and download it.
+Follow the steps to install it.
+
+>Note:
+
+>In some cases, a Destination Select window appears. This is a bug, as there is only one option available. If you see this window, select Install for all users of this computer to enable the Continue button.
+
+It is recommended to keep the default installation path.
+
+Now go to "System Preferences" > "Java". In the "Java Control Panel", click on the Java tab to check if the environment setting is correctly set. It should appear the version we just installed.
+
+To be sure, go to a terminal and type `java -version`. It should show a result similar as:
+
+>java version "1.8.0_131"
+
+> Java(TM) SE Runtime Environment (build 1.8.0_131-b11)
+
+> Java HotSpot (TM) 64-Bit Server VM (build 25.131-b11, mixed mode)
+ 
+We also need to set the Java environment variable.
+
+##### Mac OSX 10.5 or later
+
+In Mac OSX 10.5 or later, Apple recommends to set the `$JAVA_HOME` variable to `/usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`. Run next in a terminal:
+
+`$  vim .bash_profile`
+
+Write in the file: `export JAVA_HOME=$(/usr/libexec/java_home)`
+
+`$ source .bash_profile`
+
+`$ echo $JAVA_HOME`
+
+This should prompt similarly to:
+
+> /Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
+
+##### Older Mac OSX
+
+For older Mac OSX, the `/usr/libexec/java_home` doesn’t exists, so, we should set `JAVA_HOME` to the fixed path:
+
+`$  vim .bash_profile`
+
+Write in the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home`
+
+`$  source .bash_profile`
+
+`$  echo $JAVA_HOME`
+
+The output should be similar as:
+
+> /System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
+
+#### Maven
+
+Visit the page [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.2-bin.zip` file and extract it. Unzip it to the folder you want to install Maven.
+
+Open the terminal and switch to the directory where the files were extracted to and then login as Super – User.
+
+Remove the _zip_ archive:
+
+`$  rm Downloads/apache-maven-3.5.2-bin.zip`
+
+Fix the permissions:
+
+`$  chown -R root:wheel Downloads/apache-maven-3.5.2`
+
+Switch the Maven contents:
+
+`$  mv Downloads/apache-maven-3.5.2 /opt/apache-maven
+
+Archive the Admin session:
+
+`$  exit`
+
+Add Maven binaries to the path and append:
+
+`$  nano $HOME/.profile`
+ 
+`$  export PATH=$PATH:/opt/apache-maven/bin`
+
+Ctrl+x to Save and Exit from “nano”.
+
+To load the new set up run:
+
+`$  bash`
+
+To test the new installation run:
+
+`$ mvn -version`
+
+We should get a similar result like:
+
+> Maven home: C:\Program Files\Apache\maven\apache-maven-3.5.2\bin\..
+
+> Java version: 1.8.0_161, vendor: Oracle Corporation
+
+> Java home: C:\Program Files\Java\jdk1.8.0_161\jre
+
+> Default locale: es_ES, platform encoding: Cp1252
+
+> OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
 
 ## Integrated Development Environment: Eclipse
 
