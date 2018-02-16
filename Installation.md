@@ -10,7 +10,8 @@ We will use Git for distribution and sharing of code and Projects. You will ther
 
 - Install Git: You can easily install Git by following the next steps:
    
-  ###For Ubuntu run the next command in the console: ` # apt-get install git ` 
+###Ubuntu 
+ Run the next command in the console: ` # apt-get install git ` 
 
 
 
