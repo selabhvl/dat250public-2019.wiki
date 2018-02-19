@@ -390,7 +390,10 @@ We should see a message with the results of the execution:
 
 >Command start-domain executed successfully.
 
-This means that our server is up, and to check it, we can go in our browser to the url `http://localhost:4848`.
+This means that our server is up, and to check it, we can go in our browser to the url `http://localhost:4848`. We should see now a message saying that we will be redirected to the admin page, and then we should be displayed a similar panel as:
+
+
+![There was an error with the image](https://i.imgur.com/Gb0o4yQ.jpg "GlassFish Console")
 
 To stop the server, similarly as the way to start it, by running the command `$ asadmin stop-domain`.
 
