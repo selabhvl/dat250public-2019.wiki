@@ -412,7 +412,9 @@ or (for Mac/Ubuntu)
 `$  echo $DERBY_HOME`
 
 If we get a result similar to:
->C:\glassfish4\javadb\bin\.. it means that Java DB is registered, if we get an error we will need to create the environmental variable by doing (we can do it by running these commands or as we did for Java and Maven):
+>C:\glassfish4\javadb\bin\..
+
+This means that Java DB is registered, if we get an error we will need to create the environmental variable by doing (we can do it by running these commands or as we did for Java and Maven):
 
 On Windows:
 
