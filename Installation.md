@@ -397,3 +397,39 @@ This means that our server is up, and to check it, we can go in our browser to t
 
 To stop the server, similarly as the way to start it, by running the command `$ asadmin stop-domain`.
 
+## Database system: Java DB
+
+Java DB is Oracle's supported distribution of the Apache Derby open source database. It supports standard ANSI/ISO SQL through the JDBC and Java EE APIs. Java DB is bundled in the db subdirectory of the Java JDK and in the javadb subdirectory of the Glassfish installation folder.
+
+Verify that the DERBY_HOME environment variable is set and points to the root directory where the db is located.
+
+Run (for Windows):
+
+`$  echo %DERBY_HOME%`
+
+or (for Mac/Ubuntu)
+
+`$  echo $DERBY_HOME`
+
+If we get a result similar to:
+>C:\glassfish4\javadb\bin\.. it means that Java DB is registered, if we get an error we will need to create the environmental variable by doing (we can do it by running these commands or as we did for Java and Maven):
+
+On Windows:
+
+`$ set DERBY_HOME=C:\glassfish4\javadb\bin`
+
+Mac/Ubuntu:
+
+`$ export DERBY_HOME=/opt/glassfish4\javadb\bin`
+
+If we want to run Derby commands from any directory we need to add the new variables to the `PATH`.
+
+Windows: 
+
+`$set PATH=%DERBY_HOME%\bin;%PATH%`
+
+Mac/Ubuntu:
+
+`export PATH="$DERBY_HOME/bin:$PATH"`
+
+Now we should have Java DB (Derby) ready to be used.
