@@ -31,7 +31,7 @@ Reboot and check that the installation succeded by running the next Java command
 
 If the result is similar it means that both Java was succesfully installed.
 
-### Mac installation
+### Mac OS installation
 
 To get the Java JDK version go to [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 We will work with the "Java SE Development Kit 8u161" distribution, Accept License Agreement and download it.
