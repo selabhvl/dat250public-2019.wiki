@@ -1,0 +1,1 @@
+![HVL](http://home.hib.no/ansatte/lmkr/hvl-bergen-norway.png)
