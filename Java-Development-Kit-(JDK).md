@@ -17,3 +17,17 @@ Create a new variable as it is described in the image below. **Be sure to put th
 Also we need to update the `PATH`, click edit and append `%JAVA_HOME\bin` to the end (see image below).
 
 ![There was an error with the image](https://i.imgur.com/HJwf6s7.png "Adding to the PATH")
+
+Reboot and check that the installation succeded by running the next Java command with the Windows terminal:
+
+`$  java -version`
+
+> java version "1.8.0_161"
+
+> Java(TM) SE Runtime Environment (build 1.8.0_161-b12)
+
+> Java HotSpot(TM) Client VM (build 25.161-b12, mixed mode, sharing)
+
+`$  mvn - version`
+
+If the result is similar it means that both Java was succesfully installed.
