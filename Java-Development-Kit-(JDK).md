@@ -86,3 +86,52 @@ Write in the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.
 The output should be similar as:
 
 > /System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
+
+### Ubuntu
+
+
+Add the Oracle Java PPA to Apt with the following command:
+
+`$  sudo add-apt-repository ppa:webupd8team/java`
+
+Next, update your Apt package database with the following command:
+
+`$  sudo apt-get update -y`
+
+Install the latest stable version of Oracle Java 8.
+
+`$  sudo apt-get install oracle-java8-installer`
+
+Verify the Java version by running the following command:
+
+`$  java -version`
+
+We will get something like this:
+
+> java version "1.8.0_161"
+
+> Java(TM) SE Runtime Environment (build 1.8.0_91-b14)
+
+> Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
+
+The last thing is to register the `JAVA_HOME` environment variable is set and points to our JDK installation:
+ 
+  1. Check the register path of the JDK: 
+  
+     `$  sudo update-alternatives --config java`
+
+  2. Copy the path and then open `/etc/environment` using `nano` or other text editor.
+
+     `$  sudo nano /etc/environment
+
+  3. At the end of this file, add the next line (**be sure to replace the path we copied before**).
+   
+     `JAVA_HOME="/usr/lib/jvm/java-8-oracle"`
+
+  4. Save the file, close it and reload it.
+
+     `$  source /etc/environment`
+
+  5. Check that the environment variable has been correctly established:
+
+     `$  echo $JAVA_HOME`
