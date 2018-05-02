@@ -4,7 +4,7 @@ The following steps need to be completed in prepration for the mandatory program
 
 1. [Install a Git Client](https://github.com/selabhvl/dat250public/wiki/Git) for accessing code and projects in repositories
 2. [Install the Java Development Kit (JDK)](https://github.com/selabhvl/dat250public/wiki/Java-Development-Kit-(JDK)) **Version 8** 
-3. [Install the Maven tool]() for software project management 
+3. [Install the Maven tool](https://github.com/selabhvl/dat250public/wiki/Maven) for software project management 
 4. [Install the Eclipse Integrated Development Environment]() for Java EE developers 
 5. [Install the Derby Apache Relational Database]() for persisting data in Java EE applications
 6. [Install the Java EE GlassFish application server]() **Version 4** for deployment of Java EE applications
