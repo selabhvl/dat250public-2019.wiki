@@ -1,4 +1,4 @@
-### Windows
+### Windows installation
 
 To get the Java JDK version go to [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 We will work with the "Java SE Development Kit 8u161" distribution. Accept the License Agreement and download it.
@@ -31,7 +31,7 @@ Reboot and check that the installation succeded by running the next Java command
 
 If the result is similar it means that both Java was succesfully installed.
 
-### Mac
+### Mac installation
 
 To get the Java JDK version go to [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 We will work with the "Java SE Development Kit 8u161" distribution, Accept License Agreement and download it.
@@ -71,7 +71,7 @@ This should prompt something similar to:
 
 > /Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
 
-##### Older Mac OSX
+##### Older Mac OSX installation
 
 For older Mac OSX, the `/usr/libexec/java_home` doesn’t exists, so, we should set `JAVA_HOME` to the fixed path:
 
@@ -87,7 +87,7 @@ The output should be similar as:
 
 > /System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
 
-### Ubuntu
+### Ubuntu installation
 
 
 Add the Oracle Java PPA to Apt with the following command:
