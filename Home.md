@@ -1,13 +1,15 @@
 These wiki-pages provides instructions on how to set up the software development environment used in the DAT250 course. 
 
-The following tools need to be installed in order to complete the mandatory programming assignments
+The following steps need to be completed in prepration for the mandatory programming assignments related to the Development of Java Enterprise Edition (Java EE) applications 
 
-* A Git client for accessing code and projects in repositories
-* Java Development Kit (JDK) Version 8 (have we tried the 9 Version?)
-* The Maven tool for software project management 
-* The Java EE GlassFish v4 application server for deployment of Java EE applications
-* The Derby Apache Relational Database for persisting data in Java EE applications
+1. [Install a Git Client](https://github.com/selabhvl/dat250public/wiki/Git) for accessing code and projects in repositories
+2. [Install the Java Development Kit (JDK)]() **Version 8** (have we tried the 9 Version?)
+3. [Install the Maven tool]() for software project management 
+4. [Install the Eclipse Integrated Development Environment]() for Java EE developers 
+5. [Install the Derby Apache Relational Database]() for persisting data in Java EE applications
+6. [Install the Java EE GlassFish application server]() **Version 4** for deployment of Java EE applications
 
-The links above gives information on how to install the software on Windows, Mac, and Linux Ubuntu. 
+
+The links above gives information on how to install the software on Windows, Mac, and Linux Ubuntu. Further instructions on setting up the Development environment can also be found in Appendix A of the Java EE book used in the course.
 
 [Installation instructions](https://github.com/selabhvl/dat250public/wiki/Installation)
