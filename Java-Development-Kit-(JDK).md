@@ -28,6 +28,5 @@ Reboot and check that the installation succeded by running the next Java command
 
 > Java HotSpot(TM) Client VM (build 25.161-b12, mixed mode, sharing)
 
-`$  mvn - version`
 
 If the result is similar it means that both Java was succesfully installed.
