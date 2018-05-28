@@ -13,3 +13,10 @@ The following steps need to be completed in prepration for the mandatory program
 The links above gives information on how to install the software on Windows, Mac, and Linux Ubuntu. Further instructions on setting up the Development environment can also be found in Appendix A of the Java EE book used in the course.
 
 [Installation instructions](https://github.com/selabhvl/dat250public/wiki/Installation)
+
+
+Projects for testing and working during the course:
+
+1. [Small project to build from scratch](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application).
+
+2. [Same project extended](https://github.com/selabhvl/dat250public/wiki/Sample-extended).
