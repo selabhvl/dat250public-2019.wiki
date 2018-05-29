@@ -1,12 +1,23 @@
-Java DB is Oracle's supported distribution of the Apache Derby open source database. It supports standard ANSI/ISO SQL through the JDBC and Java EE APIs. Java DB is bundled in the db subdirectory of the Java JDK and in the javadb subdirectory of the Glassfish installation folder.
+Java DB is Oracle's supported distribution of the Apache Derby open source database. It supports standard ANSI/ISO SQL through the JDBC and Java EE APIs. Java DB is bundled in the javadb subdirectory of the Glassfish installation folder.
 
 Verify that the DERBY_HOME environment variable is set and points to the root directory where the db is located.
 
+Press WinKey + Pause or navigate "Control Panel" > "System and Security" > "System".
+
+Click on "Advanced system settings", "Advanced tab", "Environment Variables".
+
+The two pictures below show how to configure it.
+
+![There was an error with the image](https://i.imgur.com/iBhwsJ8.png "Creating Derby environment variable")
+
+![There was an error with the image](https://i.imgur.com/ISvBC18.png "Adding to the PATH")
+
+
 Initially we will show how to test if Java DB is properly installed by using the installation folder in the JAVA JDK, but for the rest of the course, we will use the Java DB installation folder of Glassfish.
 
-To check if the system is recognizing that Derby is located, we will navigate to the db folder (if the environment variable is set we can run the command directly) and run the `sysinfo` command:
+To check if the system is recognizing that Derby is installed, we will navigate to the javadb folder (if the environment variable is set we can run the command directly) and run the `sysinfo` command:
 
-`$  cd C:\Program Files\Java\jdk1.8.0_161\db\bin`
+`$  cd C:\glassfish4\javadb\bin`
 
 `$  sysinfo`
 
