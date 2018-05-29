@@ -18,8 +18,8 @@ We need also to update the `PATH` variable. Click edit and new to add `%JAVA_HOM
 
 ![There was an error with the image](https://i.imgur.com/8g2wn5y.png "Adding to the PATH")
 
-Reboot and check that the installation succeded by running the next Java command with the Windows terminal:
 Open a new command promt and run the following commands:
+
 `$  java -version`
 
 > java version "1.8.0_161"
