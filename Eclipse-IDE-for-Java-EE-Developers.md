@@ -4,7 +4,7 @@ We will use the Eclipse Oxygen version of the Eclipse IDE for Java EE Developers
 
 Extract it in the folder we want to have Eclipse.
 
-##Checking Eclipse is correctly installed
+## Checking Eclipse is correctly installed
 
 Open Eclipse and set a workspace for the projects to be stored.
 
