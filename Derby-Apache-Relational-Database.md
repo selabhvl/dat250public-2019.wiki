@@ -28,4 +28,4 @@ And the console should prompt:
 
 For further information of Apache Derby check the [Getting Started with Apache Derby (Java DB)](http://www.stuartellis.name/articles/derby-javadb/).
 
-To see how to create a first Database check [Creating a Derby database and running SQL statements](https://db.apache.org/derby/docs/10.5/getstart/twwdactivity1.html).
+To see how to create a first database check [Creating a Derby database and running SQL statements](https://db.apache.org/derby/docs/10.5/getstart/twwdactivity1.html).
