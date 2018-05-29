@@ -38,7 +38,7 @@ To test the installation execute the following command in a shell/terminal (Git 
 
 This should result in output similar to
 
-`git version 2.9.1`
+> git version 2.9.1
 
 The next step is to configure git such that your name and email address will be embedded whenever you commit and push code to a git repository. This is done using the `git config` command
 
