@@ -85,4 +85,4 @@ To run it press the "Run App" button located in the tool bar.
 
 ![There was an error with the image](https://i.imgur.com/9JNJWfN.png "Run App Eclipse")
 
-It should prompt "Hello World" in the Console window.
+It should prompt "Hello World!" in the Console window.
