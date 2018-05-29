@@ -2,15 +2,23 @@ GlassFish is the reference implementation of Java EE and as such supports Enterp
 
 Due to incompatibility with other components, we will not use the last release of GlassFish 5. We will work with GlassFish 4, and the distribution can be found in [Oracle Java EE SDK Downloads](http://www.oracle.com/technetwork/java/javaee/downloads/java-archive-downloads-eesdk-419427.html#java_ee_sdk-7u3-oth-JPR). Specifically, `Java Platform, Enterprise Edition 7 SDK Update 3`. Extract it in the folder we want to have GlassFish.
 
-**It is strongly recommended to decompress the GlassFish 4 file under `/opt` directory (similarly as Maven) directory on Linux systems or C: on Windows systems.**
 
 For a more comfortable usage of GlassFish, we can create a environment variable to run the command directly in our terminal, similar as we did with Java and Maven.
 
 ### Windows installation
 
-In the same way we added the Java and Maven environment variables we can add our `GLASSFISH_HOME` variable by using the path `C:\glassfish4`. Also do not forget to add this variable to the Path, as `%GLASSFISH_HOME%\bin`. Images used in the section for Java and Maven can help in this step.
+**It is strongly recommended to decompress the GlassFish 4 file under C: directory**
+
+In the same way we added the Java and Maven environment variables we can add our `GLASSFISH_HOME` variable by using the path `C:\glassfish4`. Also do not forget to add this variable to the Path, as `%GLASSFISH_HOME%\bin`. Pictures below show how to add the environment variable.
+
+![There was an error with the image](https://i.imgur.com/Wsm3IrC.png "Creating Glasfish system variable")
+
+![There was an error with the image](https://i.imgur.com/OfMrCJG.png "Adding to the PATH")
+
 
 ### Unix distributions
+
+**It is strongly recommended to decompress the GlassFish 4 file under `/opt` directory**
 
 To add the environment variable type:
 
@@ -28,7 +36,11 @@ Now GlassFish should be properly configured and we should be able to run command
 
 ### Check installation
 
-To run a server in GlassFish we can do by running the command `$  asadmin start-domain` if we configured the environment variable or navigating to our GlassFish folder /bin and the run the same command.
+To run a server in GlassFish we can do by running the command
+
+ `$  asadmin start-domain` 
+
+if we configured the environment variable or navigating to our GlassFish folder /bin and the run the same command.
 We should see a message with the results of the execution:
 
 >Waiting for domain1 to start ...................
@@ -47,5 +59,12 @@ This means that our server is up, and to check it, we can go in our browser to t
 
 ![There was an error with the image](https://i.imgur.com/Gb0o4yQ.jpg "GlassFish Console")
 
-To stop the server, similarly as the way to start it, by running the command `$ asadmin stop-domain`.
+To stop the server, similarly as the way to start it, by running the command
 
+ `$ asadmin stop-domain`.
+
+The result expected if the domain is succesfully stoped is showed below
+
+> Waiting for the domain to stop ..
+
+> Command stop-domain executed successfully.
