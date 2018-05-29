@@ -44,25 +44,24 @@ If the result is similar it means that both Java was succesfully installed.
 ### Mac OS installation
 
 
-Now go to "System Preferences" > "Java". In the "Java Control Panel", click on the Java tab to check if the environment setting is correctly set. It should appear the version we just installed.
+Now go to "System Preferences" > "Java". In the "Java Control Panel", click on the Java tab to check if the environment setting is correctly set. It should show the version just installed.
 
-To be sure, go to a terminal and type `java -version`. It should show a result similar as:
+Go to a terminal and type `java -version`. It should show a result similar as:
 
 >java version "1.8.0_131"
 
 > Java(TM) SE Runtime Environment (build 1.8.0_131-b11)
 
 > Java HotSpot (TM) 64-Bit Server VM (build 25.131-b11, mixed mode)
- 
-We also need to set the Java environment variable.
+
 
 ##### Mac OSX 10.5 or later
 
-In Mac OSX 10.5 or later, Apple recommends to set the `$JAVA_HOME` variable to `/usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`. To do this, run the next commands in a terminal:
+In Mac OSX 10.5 or later, Apple recommends to set the `$JAVA_HOME` variable to `/usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`. To do this, run following command in a terminal:
 
-`$  vim .bash_profile`
+`$  nano .bash_profile`
 
-Write in the file: `export JAVA_HOME=$(/usr/libexec/java_home)`
+Add the following line to the file: `export JAVA_HOME=$(/usr/libexec/java_home)`
 
 `$ source .bash_profile`
 
@@ -74,17 +73,17 @@ This should prompt something similar to:
 
 ##### Older Mac OSX installation
 
-For older Mac OSX, the `/usr/libexec/java_home` doesn’t exists, so, we should set `JAVA_HOME` to the fixed path:
+For older Mac OSX, the `/usr/libexec/java_home` doesn’t exists, so, we should set `JAVA_HOME` directly to the installation path:
 
-`$  vim .bash_profile`
+`$  nano .bash_profile`
 
-Write in the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home`
+Add the following line to the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home`
 
 `$  source .bash_profile`
 
 `$  echo $JAVA_HOME`
 
-The output should be similar as:
+The output should be similar to:
 
 > /System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
 
@@ -115,7 +114,7 @@ We will get something like this:
 
 > Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
 
-The last thing is to register the `JAVA_HOME` environment variable is set and points to our JDK installation:
+The last thing is to check that the `JAVA_HOME` environment variable is set and points to your JDK installation:
  
   1. Check the register path of the JDK: 
   
@@ -123,7 +122,7 @@ The last thing is to register the `JAVA_HOME` environment variable is set and po
 
   2. Copy the path and then open `/etc/environment` using `nano` or other text editor.
 
-     `$  sudo nano /etc/environment
+     `$  sudo nano /etc/environment`
 
   3. At the end of this file, add the next line (**be sure to replace the path we copied before**).
    
