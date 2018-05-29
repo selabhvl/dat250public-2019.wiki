@@ -1,8 +1,14 @@
-### Windows installation
-
 To get the Java JDK version go to the [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 We will use the Java SE Development Kit 8uxxx distribution. Accept the License Agreement and download it.
 Follow the steps to install it. It is recommended to keep the default path suggested for the installation.
+
+For Mac installations:
+
+>Note:
+
+>In some cases, a Destination Select window appears. This is a bug, as there is only one option available. If you see this window, select Install for all users of this computer to enable the Continue button.
+
+### Windows installation
 
 Next step is to configure the JAVA_HOME environment variable.
 
@@ -37,15 +43,6 @@ If the result is similar it means that both Java was succesfully installed.
 
 ### Mac OS installation
 
-To get the Java JDK version go to [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-We will work with the "Java SE Development Kit 8u161" distribution, Accept License Agreement and download it.
-Follow the steps to install it.
-
->Note:
-
->In some cases, a Destination Select window appears. This is a bug, as there is only one option available. If you see this window, select Install for all users of this computer to enable the Continue button.
-
-It is recommended to keep the default installation path.
 
 Now go to "System Preferences" > "Java". In the "Java Control Panel", click on the Java tab to check if the environment setting is correctly set. It should appear the version we just installed.
 
