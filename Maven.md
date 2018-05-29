@@ -44,11 +44,11 @@ Fix the permissions:
 
 `$  chown -R root:<user_group> Downloads/apache-maven-3.5.3`
 
-Switch the Maven contents:
+Move the Maven installation:
 
 `$  mv Downloads/apache-maven-3.5.2 /opt/apache-maven
 
-Archive the Admin session:
+Save the Admin session:
 
 `$  exit`
 
@@ -70,15 +70,17 @@ To test the new installation run:
 
 We should get a similar result like:
 
-> Maven home: C:\Program Files\Apache\maven\apache-maven-3.5.2\bin\..
+> Apache Maven 3.5.3 (138edd61fd100ec658bfa2d307c43b76940a5d7d; 2017-10-18T08:58:13+01:00)
 
-> Java version: 1.8.0_161, vendor: Oracle Corporation
+> Maven home: /opt/apache-maven-3.5.3
 
-> Java home: C:\Program Files\Java\jdk1.8.0_161\jre
+> Java version: 1.8.0_45, vendor: Oracle Corporation
 
-> Default locale: es_ES, platform encoding: Cp1252
+> Java home: /Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home/jre
 
-> OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+> Default locale: en_US, platform encoding: UTF-8
+
+> OS name: "mac os x", version: "10.8.5", arch: "x86_64", family: "mac"
 
 
 ### Ubuntu installation
