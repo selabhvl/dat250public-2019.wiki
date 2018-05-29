@@ -109,7 +109,7 @@ Back in Eclipse, we will go to the created server, right click, Add and Remove, 
 
 Similarly as done in the end of the Manually section we can open the browser and go to the url: `http://localhost:8080/Dat250TweetSmall/`. If the database has not been removed we should see the tweets that we previously created. 
 
-###Running SQL queries in Eclipse
+### Running SQL queries in Eclipse
 
 When we run the project, it is checked if the database is created, otherwise it takes the information from our entity classes and creates it automatically.
 
