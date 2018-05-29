@@ -1,18 +1,20 @@
+Visit [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.x-bin.zip` file and unzip it to the folder you want to install Maven. "x" is the last revised version. Be sure to properly set the paths, in the example used for this documentation, we use version 3.5.3)
+
 ### Windows installation
 
-Visit the page [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.x-bin.zip` file and extract it (where "x" is the last revised version. Be sure to properly set the paths, in the example used for this documentation, we use version 3.5.2). Unzip it to the folder you want to install Maven .
+We recommend to unzip to this folder:
 
-We recommend to unzip to this folder – C:\Program Files\Apache\maven
+> C:\Program Files\Apache\apache-maven-3.5.x
 
-As we did for Java ([check here](https://github.com/selabhvl/dat250public/wiki/Java-Development-Kit-(JDK))), we also need to set both `M2_HOME` and `MAVEN_HOME` variables in the Windows environment, and point it to the Maven folder.
+We also need to configure `M2_HOME` and `MAVEN_HOME` environment variables.
 
-We can see the two steps in the next two images.
+The steps are shown in two pictures below.
 
-![There was an error with the image](https://i.imgur.com/Fsp3pdI.png "Creating Maven system variables")
+![There was an error with the image](https://i.imgur.com/DCMsm7I.png "Creating Maven system variables")
 
-![There was an error with the image](https://i.imgur.com/Q68OIlU.png "Adding to the PATH")
+![There was an error with the image](https://i.imgur.com/rOPavFS.png "Adding to the PATH")
 
-Check that the installation succeded running the next Maven command with the Windows terminal:
+Check that the installation succeded by running the following Maven command in the Windows terminal:
 
 `$  mvn - version`
 
@@ -32,17 +34,15 @@ And the result is similar to:
 
 ### Mac OS installation
 
-Visit the page [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.x-bin.zip` file and extract it (where "x" is the last revised version. Be sure to properly set the paths, in the example used for this documentation, we use version 3.5.2). Unzip it to the folder you want to install Maven.
-
 Open the terminal and switch to the directory where the files were extracted to and then login as Super – User.
 
 Remove the _zip_ archive:
 
-`$  rm Downloads/apache-maven-3.5.2-bin.zip`
+`$  rm Downloads/apache-maven-3.5.3-bin.zip`
 
 Fix the permissions:
 
-`$  chown -R root:wheel Downloads/apache-maven-3.5.2`
+`$  chown -R root:<user_group> Downloads/apache-maven-3.5.3`
 
 Switch the Maven contents:
 
