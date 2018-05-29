@@ -10,7 +10,7 @@ The official build is available for download via the Git website at https://git-
 
 Follow the steps to get the installation completed. 
 
-The installation includes a command line version of Git as well as the GUI. 
+The installation includes a command line version of Git as well as a Git client. 
 
 ### Mac OS installation
 
@@ -22,7 +22,7 @@ If you do not already have git installed, you will be prompted to install it.
    
 ### Ubuntu installation
 
-The easiest way of getting `git` installed and ready to use is by using Ubuntu's default repositories.  It is recommended to have the most up-to-date version. Run the next command in the console:
+The easiest way of getting `git` installed is by using Ubuntu's default repositories.  It is recommended to have the most up-to-date version. Run the following command in a console:
  
 `$  sudo apt-get update`
 
@@ -40,13 +40,13 @@ This should result in output similar to
 
 `git version 2.9.1`
 
-The next step is to configure git such that your name and email address will be embedded whenever you commit code to a git repository. This is done using the `git config` command
+The next step is to configure git such that your name and email address will be embedded whenever you commit and push code to a git repository. This is done using the `git config` command
 
 `$  git config --global user.name "Your Name"`
 
 `$  git config --global user.email "youremail@domain.com"`
 
-If you want to check our configuration settings, you can use the git config --list command to list all configured git settings
+If you want to list all your configured git settings use:
 
 `$  git config --list`
 
