@@ -16,7 +16,7 @@ In the example the project is located in `C:\Users\Alex\Documents\Dat250TweetSim
 
 If the compilation success we should see:
 
-![There was an error with the image](https://i.imgur.com/c2H9OVB.png "Mvn install")
+![There was an error with the image](https://i.imgur.com/dqw5QgN.png "Mvn install")
 
 In the folder "target" inside our current project, a `Dat250TweetSimple.war` file should have been created.
 This is the file that we will deploy in our GlassFish server.
