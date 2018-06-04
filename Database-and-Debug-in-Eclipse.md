@@ -36,8 +36,8 @@ Right click in the Dat250TweetSimple (Apache Derby...) > Open SQL Scrapbook will
 
 Picture below shows the editor and the database views:
 
-![There was an error with the image](https://i.imgur.com/OaFN49T.png "Scrapbook and Data Source views")
+![There was an error with the image](https://i.imgur.com/kMmhVDL.png "Scrapbook and Data Source views")
 
 In the last step we will run three commands, one to display the current values (they should be three that we added in the browser), another to add a row and the last again to show how the new element was added. After this, refreshing the browser should display the new value. The picture below shows the commands and the outputs from the Eclipse SQL Results window.
 
-![There was an error with the image](https://i.imgur.com/tqEneiv.png "SQL statements and outputs")
+![There was an error with the image](https://i.imgur.com/5BqZHtW.png "SQL statements and outputs")
