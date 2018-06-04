@@ -13,9 +13,11 @@ This advanced example contains new features, and some need to be previously conf
 
 * We have introduced two REST (get) operations to show how it works. One for retrieve all tweets and the other to get one tweet (asked by id).
 
-* There has been implemented a Java Message Service based on Topic. Apart from adding the tweets to the database, if the tweet is published in a topic called "dweet", it will be processed and sent to the [Dweet platform](http://dweet.io/). We will see further how to use it and check our tweets.
+* There has been implemented a Java Message Service based on Topic. Apart from adding the tweets to the database, if the tweet is published in a topic called "dweet", it will be processed and sent (POST operation) to the [Dweet platform](http://dweet.io/). We will see further how to use it and check our tweets.
 
 ## Configuring the JMS resources
+
+Start the server from the Servers tab in Eclipse.
 
 To be able to use JMS, we need first to create two resources in our GlassFish control panel:
 
@@ -33,6 +35,49 @@ Second, in "Resources" > "JMS Resources" > "Destination Resources" press "New...
 
 ![There was an error with the image](https://i.imgur.com/pisS3Bs.png "Destination Resource") 
 
+Restart the server to apply the new configuration.
+
+##Running the application
+
+Before running the application we will configure the Dweet thing name where each one will publish when using the "dweet" topic.
+
+In the source code of the project, go to src/main/java/jms/ and open DweetConnection.java
+
+The "thingName" attribute is where the content will be published. Choose a name, change the attribute and save (Note that publications are public, so if more than one people publishes in the same thing it will affect the rest). For the example I will use "dat250" as name. 
+
+With this properties configured, the application should be ready to be deployed. With the server started, add the project to the server with the "Add and Remove..." option that appears right clicking in the server.
+
+In the browser navigate to the project (use the http://localhost:8080/Dat250TweetAdvanced/ url. **NOTE: Go always through this URL instead of going straight to the http://localhost:8080/Dat250TweetAdvanced/index.html page. It is necessary to go pass the login page first **). 
+
+Introduce the username and password to go to the tweets panel. It is slightly different to the Simple version. Now the Author is recognised from the session and the fields we can fill are Message and Topic".
+
+Introduce a first tweet with the next information and send it:
+
+Message: First Tweet.
+
+Topic: firsttopic.
+
+### Using Dweet platform
+
+Now introduce a second tweet with the next information and send the tweet.
+
+Message: Second Tweet.
+
+Topic: dweet.
+
+If we navigate to the Console in Eclipse there should be some message similar to:
+
+> Información: Sending tweet to dweet...
+
+> Información: {"User":"Alex","Message":"Second Tweet"}
+
+> Información: {"this":"succeeded","by":"dweeting","the":"dweet","with":"thing":"dat250","created":"2018-06-04T15:29:03.157Z","content":{"User":"Alex","Message":"Second Tweet"},"transaction":"bca0fd34-60c8-4bec-aaed-ff63baaf3670"}}
+
+> 2018-06-04T17:30:35.804+0200|Información: Sending tweet to dweet...
+
+To verify that the tweet was truly sent to the dweet platform, navigate to https://dweet.io:443/get/dweets/for/dat250 in the browser. Remember to change "dat250" with the thing name provided in the DweetConnection class. Picture below shows how the result should look like.
+
+![There was an error with the image](https://i.imgur.com/Xn9MDmp.png "Dweet get tweets")
 
 
 
