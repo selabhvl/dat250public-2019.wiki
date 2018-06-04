@@ -17,6 +17,8 @@ The links above gives information on how to install the software on Windows, Mac
 
 Projects for testing and working during the course:
 
-1. [Small project to build from scratch](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application).
+1. [Simple project to compile and run](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application).
 
-2. [Same project extended](https://github.com/selabhvl/dat250public/wiki/Sample-extended).
+2. [Advanced project to compile and run](https://github.com/selabhvl/dat250public/wiki/Sample-extended).
+
+3. Database inspection and project Debug
