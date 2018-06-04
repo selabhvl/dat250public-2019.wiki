@@ -24,7 +24,7 @@ Now you need to fill the properties set in the "glassfish-resources.xml" file in
 The file is concretely located in "src/main/webbapp/WEB_INF/".
 Picture below shows both the glassfish-resources.xml configuration and the last step to see our database.
 
-![There was an error with the image](https://i.imgur.com/1bsTwB9.png "Database properties")
+![There was an error with the image](https://i.imgur.com/xro8T4U.png "Database properties")
 
 Press the "Test Connection" button to verify that the properties were properly set, then "Finish".
 
