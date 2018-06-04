@@ -1,16 +1,16 @@
 
 For the first steps we will try to run a small example where the user can send "Tweets" to a database.
 
-Clone the project "xxxxx" (small tweet example) in the workspace.
-To execute this project, we will proceed by compiling and deploying both manually and with Eclipse IDE.
+Clone the project "xxxxx" (Simple Tweet example) in the workspace.
+To execute this project, we will proceed by compiling and deploying both manually (Maven) and with Eclipse IDE.
 
-## Manual proceeding
+## Maven
 
 ### Compiling the project
 
 Our project presents a typical structure of a Java EE Aplication. The file pom.xml (Project Object Model) contains the information that Maven will use to deploy. The first step is to compile the project. For this we will open a terminal and we will navigate until our project is located.
 
-In the example the project is located in `C:\Users\Alex\Documents\Dat250TweetSmall`. Once we are in such path in our terminal, we will run the next command to build the project and to generate the `.war` file 
+In the example the project is located in `C:\Users\Alex\Documents\Dat250TweetSimple`. Once we are in such path in our terminal, we will run the next command to build the project and to generate the `.war` file 
 
 `$  mvn install` 
 
@@ -18,7 +18,7 @@ If the compilation success we should see:
 
 ![There was an error with the image](https://i.imgur.com/c2H9OVB.png "Mvn install")
 
-In the folder `target` inside our current project, a `Dat250TweetSmall.war` file should have been created.
+In the folder "target" inside our current project, a `Dat250TweetSimple.war` file should have been created.
 This is the file that we will deploy in our GlassFish server.
 
 ### Deploying the project
@@ -26,7 +26,7 @@ This is the file that we will deploy in our GlassFish server.
 Before deploying our project, we need to previously start both the application and the database servers.
 In another terminal, we will navigate to `C:\glassfish4\bin`.
 
-For starting the server application we will run the command:
+For starting the application server we will run the command:
 
 `$  asadmin start-domain` 
 
@@ -46,7 +46,7 @@ The result should be:
 
 If some project is listed, we will run
 
-`$ asadmin undeploy project_name
+`$ asadmin undeploy project_name`
 
 We also need to start the database server before deploying our project. For that we will run:
 
@@ -62,15 +62,39 @@ The last outputs in the terminal should contain:
 
 Now we can proceed with the deployment. For it we need to specify where our .war file is. In the next command it is shown with the case we are showing:
 
-`$ asadmin deploy C:\Users\Alex\Documents\Dat250TweetSmall\target\Dat250TweetSmall.war`
+`$ asadmin deploy C:\Users\Alex\Documents\Dat250TweetSimple\target\Dat250TweetSimple.war`
 
-> Application deployed with name Dat250TweetSmall.
+> Application deployed with name Dat250TweetSimple.
 
 > Command deploy executed successfully.
 
-If no errors appear, we will have our application ready to be tested. Open the browser and go to the url: `http://localhost:8080/Dat250TweetSmall/`. We should see an empty form where we can write the Author and the Message and send it. If we try to write and send elements we will see that they are stored and displayed inmediatly. In the next picture there is an example of three tweets sent.
+If no errors appear, we will have our application ready to be tested. Open the browser and go to the url: `http://localhost:8080/Dat250TweetSimple/`. We should see an empty form where we can write the Author and the Message and send it. If we try to write and send elements we will see that they are stored and displayed inmediatly. In the next picture there is an example of three tweets sent.
 
 ![There was an error with the image](https://i.imgur.com/y0LFJk9.png "Example three tweets")
+
+To undeploy the application run the next command:
+
+`$ asadmin undeploy Dat250TweetSimple`
+
+> Command undeploy executed successfully.
+
+If we list the applications deployed with the command showed above (asadmin list-applications), the application should have been succesfully undeployed.
+
+Finally we can shutdown the database and the server by running:
+
+`$ asadmin stop-database`
+
+> Mon Jun 04 15:47:23 CEST 2018 : Conexi¾n obtenida para el host: 0.0.0.0, n·mero de puerto 1527.
+
+> Mon Jun 04 15:47:24 CEST 2018 : Servidor de red Apache Derby: cierre de 10.10.2.0 - (1582446)
+
+> Command stop-database executed successfully.
+
+`$ asadmin stop-domain`
+ 
+> Waiting for the domain to stop .
+
+> Command stop-domain executed successfully.
 
 ## Eclipse IDE
 
@@ -78,7 +102,9 @@ In our Eclipse we need to import the project. File / import / Existing project i
 
 We need to configure GlassFish to allow us to deploy the project from Eclipse. 
 
-In the Server tab, we will select "No servers are available. Click the link to create a new server..."
+First we need to activate the Server tab. Go to "Window" > "Show View" > "Other..." > "Server" > "Server". 
+
+In this tab, we will select "No servers are available. Click the link to create a new server..."
 Oracle / GlassFish Tools and Next (this could take some time), accept the terms and Finish (after this again could take some time to finish the installation of GlassFish tools, check the Progress tab).
 We will need to restart Eclipse to apply the installation.
 
@@ -107,7 +133,7 @@ The last outputs in the terminal should contain:
 
 Back in Eclipse, we will go to the created server, right click, Add and Remove, add our project, Finish, and right click again in the server Start.
 
-Similarly as done in the end of the Manually section we can open the browser and go to the url: `http://localhost:8080/Dat250TweetSmall/`. If the database has not been removed we should see the tweets that we previously created. 
+Similarly as done in the end of the Manually section we can open the browser and go to the url: `http://localhost:8080/Dat250TweetSimple/`. If the database has not been removed we should see the tweets that we previously created. 
 
 ### Running SQL queries in Eclipse
 
@@ -117,7 +143,7 @@ To inspect how our database looks like, we will go to "Window" > "Show View" > "
 
 In the new window, right click in "Database Connections" and select "New".
 
-Select "Derby", name it "Dat250TweetSmall" and press "Next".
+Select "Derby", name it "Dat250TweetSimple" and press "Next".
 
 In the picture below it is specified the next step.
 
@@ -138,7 +164,7 @@ Press the "Test Connection" button to verify that the properties were properly s
 
 If we navigate through the new Database displayed we will find our table Tweet and we can see/modify the properties.
 
-Right click in the Dat250TweetSmall (Apache Derby...) > Open SQL Scrapbook will open a window to run Derby commands.
+Right click in the Dat250TweetSimple (Apache Derby...) > Open SQL Scrapbook will open a window to run Derby commands.
 
 Picture below shows the editor and the database views:
 
