@@ -80,6 +80,22 @@ To verify that the tweet was truly sent to the dweet platform, navigate to https
 ![There was an error with the image](https://i.imgur.com/Xn9MDmp.png "Dweet get tweets")
 
 
+### Testing REST operations
+
+Has it was mentioned before, we have created two REST GET operations.
+The root path for every REST operation has been included in the web.xml file in src/main/webapp/WEB-INF/ directory.
+It can be found in the line:
+
+`<url-pattern>/rest/*</url-pattern>`
+
+The two GET operations have been defined in the TestRest.java class in src/main/java/rest.
+
+To see the results in the browser we just need to navigate to:
+
+[http://localhost:8080/Dat250TweetAdvanced/rest/tweets](http://localhost:8080/Dat250TweetAdvanced/rest/tweets) for all tweets.
+
+[http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2](http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2) to get the tweet with ID = 2.
+
 
 
 
