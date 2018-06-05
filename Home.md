@@ -22,3 +22,6 @@ Projects for testing and working during the course:
 2. [Advanced project to compile and run](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
 
 3. [Database inspection and project Debug](https://github.com/selabhvl/dat250public/wiki/Database-and-Debug-in-Eclipse).
+
+4.  [Create a new Java EE application](https://github.com/selabhvl/dat250public/wiki/Create-a-new-Java-EE-application). 
+
