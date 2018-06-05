@@ -1,0 +1,1 @@
+In this section it will be described how to create a Java EE application from cratch. The idea is to get a similar verion of the Advanced example showed previously [here](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
