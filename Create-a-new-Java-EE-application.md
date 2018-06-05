@@ -108,6 +108,11 @@ We need to change some parts of the configuration properties to get an up-to-dat
 
 > C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\fromscratch\.settings 
 
+If you do not know how to see where your project is located, right click in the project, "Properties" and in the "Resource" tab the Location is showed. Picture below shows this:
+
+
+![There was an error with the image](https://i.imgur.com/y7MEEd3.png "Project location")
+
 Open the file mentioned above, and modify the "jst.web" property from version "2.3" to "3.1". Picture below shows the result:
 
 ![There was an error with the image](https://i.imgur.com/EhZ4gte.png "Jst Web version")
