@@ -104,4 +104,4 @@ Result:
 
 ![There was an error with the image](https://i.imgur.com/L1EDqbz.png "REST GET tweet ID = 2")
 
-
+**NOTE: To test the REST operations is not demanded to go through the login, only for the use of the application.**
