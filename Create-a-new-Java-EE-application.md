@@ -106,7 +106,7 @@ We need to change some parts of the configuration properties to get an up-to-dat
 ```
 5. We need to update the "org.eclipse.wst.common.project.facet.core.xml" file inside the .settings folder in our workspace, where our application has been created. Navigate to it with the file explorer. In this example I will navigate to:
 
-> C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\fromscratch\.settings 
+> C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\fromscratch\ .settings 
 
 If you do not know how to see where your project is located, right click in the project, "Properties" and in the "Resource" tab the Location is showed. Picture below shows this:
 
