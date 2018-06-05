@@ -47,7 +47,7 @@ The "thingName" attribute is where the content will be published. Choose a name,
 
 With this properties configured, the application should be ready to be deployed. With the server started, add the project to the server with the "Add and Remove..." option that appears right clicking in the server.
 
-In the browser navigate to the project (use the http://localhost:8080/Dat250TweetAdvanced/ url. **NOTE: Go always through this URL instead of going straight to the http://localhost:8080/Dat250TweetAdvanced/index.html page. It is necessary to go pass the login page first **). 
+In the browser navigate to the project (use the http://localhost:8080/Dat250TweetAdvanced/ url. **NOTE: Go always through this URL instead of going straight to the http://localhost:8080/Dat250TweetAdvanced/index.html page. It is necessary to go pass the login page first**). 
 
 Introduce the username and password to go to the tweets panel. It is slightly different to the Simple version. Now the Author is recognised from the session and the fields we can fill are Message and Topic".
 
