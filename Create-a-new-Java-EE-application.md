@@ -119,6 +119,10 @@ Open the file mentioned above, and modify the "jst.web" property from version "2
 
 Save the changes, Refresh the project and  Go to "Project" > "Clean..." and Clean the project.
 
+Right click in the project, "Properties", "Project Facets" and verify that Dynamic Web Module and Java are configured as showed in picture below:
+
+
+
 6. Create a META-INF folder inside main/resources path and create a persistence.xml inside. Add the next code and save the file: 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -140,8 +144,10 @@ http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 
 There should not be any error marked now.
 
+8. Check that the project compiles without errors. Right click in the project, "Run as" > "Maven build...", in the "Goals" input text type "Compile", and Run it. Check the "BUILD SUCCESS" in the Console.
+
+9. Now we should be able to add the project to the server and run it. Try to deploy it with the "Add and Remove..." option in the server and check if the Hello World is shown in the browser (http://localhost:8080/fromscratch/).
 
 
+From this point, the base is set for a project. Now try to build the advanced version of the Tweet examples by yourself.
  
-
-
