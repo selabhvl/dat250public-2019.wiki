@@ -21,7 +21,7 @@ We need to change some parts of the configuration properties to get an up-to-dat
 	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
 	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
 	version="3.1">
-    <display-name>Servlet 3.0 Web Application</display-name>
+    <display-name>Servlet 3.1 Web Application</display-name>
 </web-app>
 
 ```
