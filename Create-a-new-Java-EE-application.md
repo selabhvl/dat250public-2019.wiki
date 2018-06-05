@@ -113,9 +113,9 @@ If you do not know how to see where your project is located, right click in the 
 
 ![There was an error with the image](https://i.imgur.com/y7MEEd3.png "Project location")
 
-Open the file mentioned above, and modify the "jst.web" property from version "2.3" to "3.1". Picture below shows the result:
+Open the file mentioned above, and modify the "jst.web" property from version "2.3" to "3.1" and "java" from "1.5" to "1.8". Picture below shows the result:
 
-![There was an error with the image](https://i.imgur.com/EhZ4gte.png "Jst Web version")
+![There was an error with the image](https://i.imgur.com/goEMiA5.png "Jst Web version")
 
 Save the changes, Refresh the project and  Go to "Project" > "Clean..." and Clean the project.
 
