@@ -37,7 +37,7 @@ Second, in "Resources" > "JMS Resources" > "Destination Resources" press "New...
 
 Restart the server to apply the new configuration.
 
-##Running the application
+## Running the application
 
 Before running the application we will configure the Dweet thing name where each one will publish when using the "dweet" topic.
 
