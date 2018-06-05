@@ -1,4 +1,4 @@
-In this section it will be described how to create a Java EE application from cratch. The idea is to get a similar verion of the Advanced example showed previously [here](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
+In this section it will be described how to create a Java EE application from scratch. The idea is to get a similar verion of the Advanced example showed previously [here](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
 
 In Eclipse IDE, go to "File" > "New" > "Maven project".
 
@@ -104,7 +104,7 @@ We need to change some parts of the configuration properties to get an up-to-dat
 	</pluginManagement>
 </build>
 ```
-5. We need to update the "org.eclipse.wst.common.project.facet.core.xml" file inside the .settings folder in our workspace, where our application has been created. Navigate to it with the file explorer. In this example I will navigate to:
+5. We need to update the "org.eclipse.wst.common.project.facet.core.xml" file inside the .settings folder in our workspace, where our application has been created. Navigate to it with the files explorer. In this example I will navigate to:
 
 > C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\fromscratch\ .settings 
 
@@ -117,9 +117,11 @@ Open the file mentioned above, and modify the "jst.web" property from version "2
 
 ![There was an error with the image](https://i.imgur.com/goEMiA5.png "Jst Web version")
 
-Save the changes, Refresh the project and  Go to "Project" > "Clean..." and Clean the project.
+Save the changes, Refresh the project and  go to "Project" > "Clean..." and Clean the project.
 
 Right click in the project, "Properties", "Project Facets" and verify that Dynamic Web Module and Java are configured as showed in picture below:
+
+![There was an error with the image](https://i.imgur.com/cIrLbfU.png "Project Facets")
 
 6. Right click in the project, "Maven" > "Update Project..." and press OK.
 
