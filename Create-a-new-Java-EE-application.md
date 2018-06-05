@@ -121,33 +121,18 @@ Save the changes, Refresh the project and  Go to "Project" > "Clean..." and Clea
 
 Right click in the project, "Properties", "Project Facets" and verify that Dynamic Web Module and Java are configured as showed in picture below:
 
-
-
-6. Create a META-INF folder inside main/resources path and create a persistence.xml inside. Add the next code and save the file: 
-```XML
-<?xml version="1.0" encoding="UTF-8"?>
-<persistence version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence"
-xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
-http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
-	<persistence-unit name="fromscratch" transaction-type="JTA">
-   	 <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
-   	 <jta-data-source>java:app/jdbc/fromscratch</jta-data-source>
-	 <properties>
-	 	<property name="javax.persistence.schema-generation.database.action" value="create"/>
-	 </properties>
-	</persistence-unit>
-</persistence>
-```
-
-7. Right click in the project, "Maven" > "Update Project..." and press OK.
+6. Right click in the project, "Maven" > "Update Project..." and press OK.
 
 There should not be any error marked now.
 
-8. Check that the project compiles without errors. Right click in the project, "Run as" > "Maven build...", in the "Goals" input text type "Compile", and Run it. Check the "BUILD SUCCESS" in the Console.
+7. Check that the project compiles without errors. Right click in the project, "Run as" > "Maven build...", in the "Goals" input text type "Compile", and Run it. Check the "BUILD SUCCESS" in the Console.
 
-9. Now we should be able to add the project to the server and run it. Try to deploy it with the "Add and Remove..." option in the server and check if the Hello World is shown in the browser (http://localhost:8080/fromscratch/).
+8. Now we should be able to add the project to the server and run it. Try to deploy it with the "Add and Remove..." option in the server and check if the Hello World is shown in the browser (http://localhost:8080/fromscratch/).
 
 
 From this point, the base is set for a project. Now try to build the advanced version of the Tweet examples by yourself.
- 
+Things to take into account:
+
+* The persistence.xml and the glassfish-resources.xml files need to be properly configured and located (use the projects provided as reference).
+
+* Remember to create the JMS resources in the Glassfish control panel to be able to use the JMS feature.
