@@ -67,13 +67,13 @@ Topic: dweet.
 
 If we navigate to the Console in Eclipse there should be some message similar to:
 
-> Información: Sending tweet to dweet...
+> Information: Sending tweet to dweet...
 
-> Información: {"User":"Alex","Message":"Second Tweet"}
+> Information: {"User":"Alex","Message":"Second Tweet"}
 
-> Información: {"this":"succeeded","by":"dweeting","the":"dweet","with":"thing":"dat250","created":"2018-06-04T15:29:03.157Z","content":{"User":"Alex","Message":"Second Tweet"},"transaction":"bca0fd34-60c8-4bec-aaed-ff63baaf3670"}}
+> Information: {"this":"succeeded","by":"dweeting","the":"dweet","with":"thing":"dat250","created":"2018-06-04T15:29:03.157Z","content":{"User":"Alex","Message":"Second Tweet"},"transaction":"bca0fd34-60c8-4bec-aaed-ff63baaf3670"}}
 
-> 2018-06-04T17:30:35.804+0200|Información: Sending tweet to dweet...
+> Information: Sending tweet to dweet...
 
 To verify that the tweet was truly sent to the dweet platform, navigate to https://dweet.io:443/get/dweets/for/dat250 in the browser. Remember to change "dat250" with the thing name provided in the DweetConnection class. Picture below shows how the result should look like.
 
