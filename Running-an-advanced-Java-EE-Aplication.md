@@ -94,9 +94,14 @@ To see the results in the browser we just need to navigate to:
 
 [http://localhost:8080/Dat250TweetAdvanced/rest/tweets](http://localhost:8080/Dat250TweetAdvanced/rest/tweets) for all tweets.
 
+Result:
+
+![There was an error with the image](https://i.imgur.com/vo0yUP3.png "REST GET tweets")
+
 [http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2](http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2) to get the tweet with ID = 2.
 
+Result:
 
-
+![There was an error with the image](https://i.imgur.com/L1EDqbz.png "REST GET tweet ID = 2")
 
 
