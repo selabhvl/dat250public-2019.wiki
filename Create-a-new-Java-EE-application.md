@@ -12,7 +12,7 @@ For the next information use the one provided in the picture below, then press F
 
 We need to change some parts of the configuration properties to get an up-to-date application:
 
-1. Right click in the project, and go to "Properties". Go to"Java Compiler" and deselect the "Enable project specific settings". Click in Configure Workspace Settings... and verify that the "Compiler compliance level" is set to 1.8.
+1. Right click in the project, and go to "Properties". Go to"Java Compiler" and deselect the "Enable project specific settings". Click in Configure Workspace Settings... and verify that the "Compiler compliance level" is set to 1.8. Apply and close the changes, and press Yes if you are asked to build the project.
 
 2. The web.xml version created needs to be updated. Go to src/main/webapp/WEB-INF, open the web.xml and sustitute the content with this:
 
