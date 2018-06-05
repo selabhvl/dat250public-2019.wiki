@@ -129,8 +129,7 @@ There should not be any error marked now.
 
 7. Check that the project compiles without errors. Right click in the project, "Run as" > "Maven build...", in the "Goals" input text type "Compile", and Run it. Check the "BUILD SUCCESS" in the Console.
 
-8. Now we should be able to add the project to the server and run it. Try to deploy it with the "Add and Remove..." option in the server and check if the Hello World is shown in the browser (http://localhost:8080/fromscratch/).
-
+8. Now we should be able to add the project to the server and run it. Try to deploy it with the "Add and Remove..." option in the server, wait for the server to be "[Started, Synchronized]" and check if the Hello World is shown in the browser (http://localhost:8080/fromscratch/).
 
 From this point, the base is set for a project. Now try to build the advanced version of the Tweet examples by yourself.
 Things to take into account:
