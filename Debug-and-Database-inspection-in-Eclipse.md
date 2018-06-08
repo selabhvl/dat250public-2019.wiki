@@ -1,4 +1,11 @@
-### Running SQL queries in Eclipse
+### Debugging
+
+Debugging allows you to run a program interactively while watching the source code and the variables during the execution.
+
+To debug our application right click in the GlasFish4 server (in the Servers tab) and press "Debug".
+If our application is already running, we can either stop the server and debug it, or press "Restart and Debug" instead.
+
+### Database inspection
 
 When we run the project, it is checked if the database is created, otherwise it takes the information from our entity classes and creates it automatically.
 
@@ -41,10 +48,3 @@ Picture below shows the editor and the database views:
 In the last step we will run three commands, one to display the current values (they should be three that we added in the browser), another to add a row and the last again to show how the new element was added. After this, refreshing the browser should display the new value. The picture below shows the commands and the outputs from the Eclipse SQL Results window.
 
 ![There was an error with the image](https://i.imgur.com/5BqZHtW.png "SQL statements and outputs")
-
-### Debugging in Eclipse
-
-Debugging allows you to run a program interactively while watching the source code and the variables during the execution.
-
-To debug our application right click in the GlasFish4 server (in the Servers tab) and press "Debug".
-If our application is already running, we can either stop the server and debug it, or press "Restart and Debug" instead.
