@@ -1,6 +1,6 @@
 In this page we will introduce an advanced version of Simple project showed [here](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application) using the Eclipse IDE.
 
-Clone the project from the "xxxx" repository.
+Clone the project from the "Dat250TweetAdvanced" repository.
 
 In our Eclipse we need to import the project. File / import / Existing project into Workspace and launch the project.
 We do not need to configure GlassFish again since we already did it for the sample case.
