@@ -1,7 +1,7 @@
 
 For the first steps we will try to run a small example where the user can send "Tweets" to a database.
 
-Clone the project "xxxxx" (Simple Tweet example) in the workspace.
+Clone the project "Dat250TweetSimple" from the Code tab (Simple Tweet example) in the workspace.
 To execute this project, we will proceed by compiling and deploying both manually (Maven) and with Eclipse IDE.
 
 ## Maven
