@@ -11,7 +11,7 @@ The following steps need to be completed in prepration for the mandatory program
 
 Following the links above gives more information on how to install the software on Windows, MacOS, and Linux Ubuntu.
 
-Projects and tutorials for testing testing the Java EE installation
+Projects and tutorials for testing and validating the Java EE installation
 
 1. [Simple Java EE project and application to compile and run](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application)
 2. [Advanced Java EE project and application to compile and run](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication)
