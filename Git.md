@@ -1,5 +1,3 @@
-## Git - Version Control
-
 We will use Git for distribution and sharing of code and projects. As a first step you should create a github account on  https://github.com/ (in case you do not already have an account)
 
 The following explains how to install a git-client on your machine. Further information on how to use git is available via https://git-scm.com/doc
