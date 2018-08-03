@@ -1,24 +1,30 @@
-Visit [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.x-bin.zip` file and unzip it to the folder you want to install Maven. "x" is the last revised version. Be sure to properly set the paths, in the example used for this documentation, we use version 3.5.3)
+We will use the Maven software management tool to be able to compile and deploy Java EE applications without relaying on specific IDE functionality.
 
-### Windows installation
+### Download
 
-We recommend to unzip to this folder:
+Visit [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.<x>-bin.zip` file where "x" is the last revised version. Be sure to properly set the paths below. In the examples we have uversion 3.5.3, but you may need to change this according to the version of Maven that was downloaded.
 
-> C:\Program Files\Apache\apache-maven-3.5.x
+### Installation
 
-We also need to configure `M2_HOME` and `MAVEN_HOME` environment variables.
+The first step is unzip the downloaded .zip file it to the folder where you want to install Maven.
 
-The steps are shown in two pictures below.
+#### Windows
+
+We recommend to unzip to this folder
+
+`C:\Program Files\Apache\apache-maven-3.5.x`
+
+We also need to configure `M2_HOME` and `MAVEN_HOME` environment variables. The steps are illustrated in two figures below.
 
 ![There was an error with the image](https://i.imgur.com/DCMsm7I.png "Creating Maven system variables")
 
 ![There was an error with the image](https://i.imgur.com/rOPavFS.png "Adding to the PATH")
 
-Check that the installation succeded by running the following Maven command in the Windows terminal:
+Check that the installation was successful by running the following Maven command in the Windows terminal
 
-`$  mvn - version`
+`$  mvn -version`
 
-And the result is similar to:
+The result should look similar to
 
 >Apache Maven 3.5.2
 
@@ -32,43 +38,27 @@ And the result is similar to:
 
 > OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
 
-### Mac OS installation
+#### MacOS
 
-Open the terminal and switch to the directory where the files were extracted to and then login as Super – User.
-
-Remove the _zip_ archive:
-
-`$  rm Downloads/apache-maven-3.5.3-bin.zip`
-
-Fix the permissions:
-
-`$  chown -R root:<user_group> Downloads/apache-maven-3.5.3`
-
-Move the Maven installation:
-
-`$  mv Downloads/apache-maven-3.5.2 /opt/apache-maven
-
-Save the Admin session:
-
-`$  exit`
-
-Add Maven binaries to the path and append:
+Open a terminal and switch to the directory where the files were extracted and add the maven binaries to the path using
 
 `$  nano $HOME/.profile`
- 
+
+and adding the following line
+
 `$  export PATH=$PATH:/opt/apache-maven/bin`
 
-Ctrl+x to Save and Exit from “nano”.
+Use *Ctrl+x* to *Save* and *Exit* from nano.
 
-To load the new set up run:
+To load the new set up run
 
 `$  bash`
 
-To test the new installation run:
+To test the new installation run
 
 `$ mvn -version`
 
-We should get a similar result like:
+You should get output similar to
 
 > Apache Maven 3.5.3 (138edd61fd100ec658bfa2d307c43b76940a5d7d; 2017-10-18T08:58:13+01:00)
 
@@ -83,10 +73,7 @@ We should get a similar result like:
 > OS name: "mac os x", version: "10.8.5", arch: "x86_64", family: "mac"
 
 
-### Ubuntu installation
-
-Visit the page [Maven official website](https://maven.apache.org/download.cgi) and download the `apache-maven-3.5.x-bin.zip` file and extract it (where "x" is the last revised version. Be sure to properly set the paths, in the example used for this documentation, we use version 3.5.2).
-
+#### Ubuntu Linux
 
 Rename the extracted folder from `apache-maven-3.5.2` to `maven`.
 
@@ -96,7 +83,7 @@ Next, we will need to setup the environment variables such as `M2_HOME`, `M2`, `
 
 `$  sudo nano /etc/profile.d/mavenenv.sh`
 
-Add the following lines:
+Add the following lines
 
 `export M2_HOME=/opt/maven`
 
@@ -112,9 +99,9 @@ Once everything has been successfully configured, check the version of the Apach
 
 `$  mvn --version`
 
-We should see the something similar to this output:
+The output should be similar to
 
-> Apache Maven 3.3.9 (bb52d8502b132ec0a5a3f4c09453c07478323dc5; 2015-11-10T22:11:47+05:30)
+> Apache Maven 3.5.3 (138edd61fd100ec658bfa2d307c43b76940a5d7d; 2017-10-18T08:58:13+01:00)
 
 > Maven home: /opt/maven
 
