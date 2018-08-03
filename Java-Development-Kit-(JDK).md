@@ -1,30 +1,31 @@
+We will use the Java SE Development Kit 8u<xxx> distribution due to current compatibility issues between the most recent version of JDK and the Java EE GlassFish application server.
+
+### Download
+
 To get the Java JDK version go to the [official Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-We will use the Java SE Development Kit 8uxxx distribution. Accept the License Agreement and download it.
-Follow the steps to install it. It is recommended to keep the default path suggested for the installation.
+Accept the License Agreement and download it.
 
-For Mac installations:
+### Installation and configuration
 
->Note:
+#### Windows
 
->In some cases, a Destination Select window appears. This is a bug, as there is only one option available. If you see this window, select Install for all users of this computer to enable the Continue button.
+Double-click on the downloaded .exe file and follow the steps to install it. It is recommended to keep the default path suggested for the installation.
 
-### Windows installation
+Next step is to configure the `JAVA_HOME` environment variable.
 
-Next step is to configure the JAVA_HOME environment variable.
+Press *WinKey + Pause* or navigate *Control Panel > System and Security > System*.
 
-Press WinKey + Pause or navigate "Control Panel" > "System and Security" > "System".
+Click on *Advanced system settings*, *Advanced tab*, *Environment Variable*.
 
-Click on "Advanced system settings", "Advanced tab", "Environment Variables".
-
-Create a new variable as shown in the picture below. **Be sure to put the path where your previously installed the java development kit (JDK)**.
+Create a new variable as shown in the picture below. **Be sure to set the value of the variable to the path where your previously installed the JDK**.
 
 ![There was an error with the image](https://i.imgur.com/Nrvn1Ra.png "Creating Java system variable")
 
-We need also to update the `PATH` variable. Click edit and new to add `%JAVA_HOME\bin`.(see picture below).
+We need also to update the `PATH` variable. Click edit and new to add `%JAVA_HOME\bin` (see picture below).
 
 ![There was an error with the image](https://i.imgur.com/8g2wn5y.png "Adding to the PATH")
 
-Open a new command promt and run the following commands:
+Open a new command prompt and run the following commands:
 
 `$  java -version`
 
@@ -38,15 +39,20 @@ Open a new command promt and run the following commands:
 `$  javac -version`
 
 > javac 1.8.0_161
- 
-If the result is similar it means that both Java was succesfully installed.
 
-### Mac OS installation
+If your output is similar it indicates that Java was successfully installed.
 
+#### Mac OS installation
 
-Now go to "System Preferences" > "Java". In the "Java Control Panel", click on the Java tab to check if the environment setting is correctly set. It should show the version just installed.
+Double click on the the downloaded .dmg file.
 
-Go to a terminal and type `java -version`. It should show a result similar as:
+>Note:
+
+>In some cases, a Destination Select window appears. This is a bug, as there is only one option available. If you see this window, select Install for all users of this computer to enable the Continue button.
+
+Now go to *System Preferences > Java* it should show the version just installed.
+
+Go to a terminal and type `java -version`. It should show a result similar to
 
 >java version "1.8.0_131"
 
@@ -54,10 +60,9 @@ Go to a terminal and type `java -version`. It should show a result similar as:
 
 > Java HotSpot (TM) 64-Bit Server VM (build 25.131-b11, mixed mode)
 
-
 ##### Mac OSX 10.5 or later
 
-In Mac OSX 10.5 or later, Apple recommends to set the `$JAVA_HOME` variable to `/usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`. To do this, run following command in a terminal:
+In Mac OSX 10.5 or later, Apple recommends to set the `$JAVA_HOME` variable to `/usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`. To do this, run following command in a terminal to start the nano editor:
 
 `$  nano .bash_profile`
 
@@ -67,28 +72,27 @@ Add the following line to the file: `export JAVA_HOME=$(/usr/libexec/java_home)`
 
 `$ echo $JAVA_HOME`
 
-This should prompt something similar to:
+This should prompt something similar to
 
 > /Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
 
 ##### Older Mac OSX installation
 
-For older Mac OSX, the `/usr/libexec/java_home` doesn’t exists, so, we should set `JAVA_HOME` directly to the installation path:
+For older Mac OSX, the `/usr/libexec/java_home` does not exists, so, we should set `JAVA_HOME` directly to the installation path
 
 `$  nano .bash_profile`
 
-Add the following line to the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home`
+Add the following (or similar) line to the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home`
 
 `$  source .bash_profile`
 
 `$  echo $JAVA_HOME`
 
-The output should be similar to:
+The output should be similar to
 
 > /System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home
 
-### Ubuntu installation
-
+#### Ubuntu Linux installation
 
 Add the Oracle Java PPA to Apt with the following command:
 
@@ -106,7 +110,7 @@ Verify the Java version by running the following command:
 
 `$  java -version`
 
-We will get something like this:
+The output should be similar to
 
 > java version "1.8.0_161"
 
@@ -115,17 +119,17 @@ We will get something like this:
 > Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
 
 The last thing is to check that the `JAVA_HOME` environment variable is set and points to your JDK installation:
- 
-  1. Check the register path of the JDK: 
-  
+
+  1. Check the register path of the JDK:
+
      `$  sudo update-alternatives --config java`
 
-  2. Copy the path and then open `/etc/environment` using `nano` or other text editor.
+  2. Copy the path and then open `/etc/environment` using `nano` or another text editor.
 
      `$  sudo nano /etc/environment`
 
   3. At the end of this file, add the next line (**be sure to replace the path we copied before**).
-   
+
      `JAVA_HOME="/usr/lib/jvm/java-8-oracle"`
 
   4. Save the file, close it and reload it.
