@@ -1,52 +1,45 @@
 Eclipse provides tools supporting Java developers in creating Java EE and Web applications, including a Java IDE, plugins for Java EE, JPA, JSF, Mylyn and Git.
 
-We will use the Eclipse Oxygen version of the Eclipse IDE for Java EE Developers. It can be downloaded from the [official Eclipse IDE Downloads](https://www.eclipse.org/downloads/eclipse-packages/). Click in `Eclipse IDE for Java EE Developers` and in the redirected page you will find our distribution at the right side of the page.
+### Download
 
-Extract it in the folder we want to have Eclipse.
+We will use the Eclipse IDE for Java EE Developers. It can be downloaded from the [official Eclipse IDE Downloads](https://www.eclipse.org/downloads/eclipse-packages/).
 
-## Checking Eclipse is correctly installed
+### Installation
 
-Open Eclipse and set a workspace for the projects to be stored.
+- **Windows**: Extract the .zip in the folder where you want install Eclipse.
+- **MacOS**: double-click on the .dmg file and move the Eclipse application to the folder where you want to install.
+- **Linux**: extract the tar.gz file in the folder where you want to install Eclipse.
 
-Create a new Maven project:
+### Validation
 
-"File" > "New" > "Maven Project".
-
-Press "Next".
-
-Select the option wirh Artifact Id "maven-archetype-quickstart and click "Next"
-
-For the last window select the next configuration and press "Finish":
+1. Open Eclipse and set a workspace where the projects are to be stored.
+2. Create a new Maven project using  *File > New > Maven Project* and Press *Next*.
+3. Select the option wirh Artifact Id "maven-archetype-quickstart and click *Next*.
+4. For the last window select the next configuration and press *Finish*
 
 ![There was an error with the image](https://i.imgur.com/XMDA0WS.png "Creating a Maven project")
 
-The project is now created, but there are some properties that need to be ajusted.
+The Eclipse project is now created, but there are some properties that need to be adjusted.
 
-Right click in the project created and click in "Properties".
-
-In the "Java Compiler" tab, deselect the option "Use compliance from execution 'J2SE-1.5' on the 'Java Build Path'"
-
-and change the version to 1.8. Picture below clarifies this:
+1. Right click on the project created and select in *Properties*.
+2. In the *Java Compiler* tab, deselect the option *Use compliance from execution 'J2SE-1.5' on the 'Java Build Path'* and change the version to 1.8 as illustrated in the figure below
 
 ![There was an error with the image](https://i.imgur.com/JkLohuE.png "Changing the Java Compiler version")
-
-In order to refresh our project, we will right click "Maven" > "Update project...", verify that the project is marked  and press "OK".
-
-When it finishes, again right click, "Run as" > "Maven build..." and in the Goals input type `compile`.
-
-Press "Run" and verify that the compilation success in the Console. The output should be similar to:
+3. Refresh the project by right click and selecting *Maven > Update project...*, verify that the project is marked and press *OK*.
+4. When the update finishes, right click on the project and select, Run as > Maven build...* and in the *Goals* input type `compile`.
+5. Verify that the compilation success in the Console. The output should be similar to:
 
 > [INFO] Scanning for projects...
 
 > [INFO]        
-                                                                 
+
 > [INFO] ------------------------------------------------------------------------
 
 > [INFO] Building helloworld 0.0.1-SNAPSHOT
 
 > [INFO] ------------------------------------------------------------------------
 
-> [INFO] 
+> [INFO]
 
 > [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ helloworld ---
 
@@ -54,7 +47,7 @@ Press "Run" and verify that the compilation success in the Console. The output s
 
 > [INFO] skip non existing resourceDirectory C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\helloworld\src\main\resources
 
-> [INFO] 
+> [INFO]
 
 > [INFO] --- maven-compiler-plugin:3.1:compile (default-compile) @ helloworld ---
 
@@ -76,13 +69,10 @@ Press "Run" and verify that the compilation success in the Console. The output s
 
 The last step is to Run the project.
 
-If you navigate into the project, inside the src/main/java folder, in the com.hvl.helloworld package it should be a java file "App.java".
-
-It contains a "Hello World" program.
-
-To run it press the "Run App" button located in the tool bar.
+1. Navigate to the src/main/java folder, in the com.hvl.helloworld package it should have a file named *App.java*. It contains a *Hello World* program.
+2. Run it by pressing the *Run* button located in the tool bar.
 
 
 ![There was an error with the image](https://i.imgur.com/9JNJWfN.png "Run App Eclipse")
 
-It should prompt "Hello World!" in the Console window.
+It should output "Hello World!" in the Eclipse console window.
