@@ -106,41 +106,42 @@ Waiting for the domain to stop .
 Command stop-domain executed successfully.
 ```
 
-## Eclipse IDE
+### Eclipse IDE
 
-In our Eclipse we need to import the project. File / import / Existing project into Workspace and we launch our project.
+To compile and deploy the application using Eclipse first import the application project into Eclipse using *File > Import... > Existing project into Workspace*.
 
-We need to configure GlassFish to allow us to deploy the project from Eclipse.
+Next, the GlassFish application server needs to be configured to deploy the application from Eclipse.
 
-First we need to activate the Server tab. Go to "Window" > "Show View" > "Other..." > "Server" > "Server".
+1. Activate the *Server* tab by going to *Window > Show View > Other... > Server > Server*.
+2. Select *No servers are available. Click the link to create a new server...*,
+*Oracle / GlassFish Tools* and *Next* (this could take some time), accept the terms and *Finish*. It may take some time to finish the installation of GlassFish tools, check the Progress tab.
+3. Restart Eclipse to apply the installation.
+4. Select *Window > Show View > Other... > Server > Server* and *No servers are available*. Click the link to *create a new server...* and select *GlassFish / Glassfish*.
+5.  For the server's host name and the server name use the default values.
+6. Select *Next* and specify where Glassfish and JDK are located. In this example the URLs are
 
-In this tab, we will select "No servers are available. Click the link to create a new server..."
-Oracle / GlassFish Tools and Next (this could take some time), accept the terms and Finish (after this again could take some time to finish the installation of GlassFish tools, check the Progress tab).
-We will need to restart Eclipse to apply the installation.
+```
+GlassFish: C:\glassfish4
+JDK: C:\Program Files\Java\jdk1.8.0_161
+```
 
-When the restart is done, we will press again "No servers are available. Click the link to create a new server..." and now we will select GlassFish / Glassfish. For the server's host name and the server name we can use the default names.
-Going Next we will need to specify where Glassfish and JDK are located. In this example the URLs are:
+7. Press *Next*, and leave the fields with the default configuration, except the checkbox *Use JAR archives for deployment* that needs to be marked.
+8. Press *Finish* and GlassFish is ready.
 
-> GlassFish: C:\glassfish4
-
-> JDK: C:\Program Files\Java\jdk1.8.0_161
-
-Press Next, and leave the fields with the default configuration, except the checkbox "Use JAR archives for deployment", that we will need to mark.
-
-Once we press Finish, GlassFish will be ready.
-
-Before deploying, we need to run the database server. For that we will open a terminal and navigate to the bin folder inside GlassFish, and run the command:
+Before deploying, we need to run the database server
 
 `$  asadmin start-database`
 
-The last outputs in the terminal should contain:
+The output should be similar to
 
-> Starting database in the background.
+```
+Starting database in the background.
+Log redirected to C:\glassfish4\glassfish\databases\derby.log.
+Command start-database executed successfully.
+```
 
-> Log redirected to C:\glassfish4\glassfish\databases\derby.log.
+9. Back in Eclipse, go to the created *Server* tab, right click, *Add and Remove*, add the application project and select *Finish*
 
-> Command start-database executed successfully.
+10. Right click again in the server tab ans select *Start*.
 
-Back in Eclipse, we will go to the created server, right click, Add and Remove, add our project, Finish, and right click again in the server Start.
-
-Similarly as done in the end of the Manually section we can open the browser and go to the url: `http://localhost:8080/Dat250TweetSimple/`. If the database has not been removed we should see the tweets that we previously created.
+Similarly as done in the end of the Maven section, we can open the browser and go to the url: http://localhost:8080/Dat250TweetSimple/. If the database has not been removed we should see the tweets that we previously created.
