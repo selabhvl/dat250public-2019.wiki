@@ -1,108 +1,118 @@
 
-For the first steps we will try to run a small example where the user can send "Tweets" to a database.
+Below we will compile and deploy a small example of a Java EE application where a user can enter tweets in a web application and the tweets are stored in a database.
 
-Clone the project "Dat250TweetSimple" from the Code tab (Simple Tweet example) in the workspace.
-To execute this project, we will proceed by compiling and deploying both manually (Maven) and with Eclipse IDE.
+The code for the tweeet application example is contained in the [DAT250 repository](https://github.com/selabhvl/dat250public/tree/master/Dat250TweetSimple).
 
-## Maven
+Below you learn how to compile and deploy the project using Maven and using the Eclipse IDE.
 
-### Compiling the project
+### Maven
 
-Our project presents a typical structure of a Java EE Aplication. The file pom.xml (Project Object Model) contains the information that Maven will use to deploy. The first step is to compile the project. For this we will open a terminal and we will navigate until our project is located.
+Our project has the typical structure of a Java EE Application. The file `pom.xml` (Project Object Model) contains the information that Maven uses to compile and deploy the application. Below, we assume that the project is located in `C:\Users\Alex\Documents\Dat250TweetSimple` and you will have to adapt the commands to where you have cloned the DAT250 repository.
 
-In the example the project is located in `C:\Users\Alex\Documents\Dat250TweetSimple`. Once we are in such path in our terminal, we will run the next command to build the project and to generate the `.war` file 
+#### Compiling
 
-`$  mvn install` 
+The first step is to compile the project.
 
-If the compilation success we should see:
+1. Open a command prompt/terminal and navigate to the folder where the pom.xml file is located.
+
+2. Ru the maven command to compile and generate the `.war` file for the application:
+
+  `$  mvn install`
+
+If the compilation succeeds you should see an output similar to
 
 ![There was an error with the image](https://i.imgur.com/dqw5QgN.png "Mvn install")
 
-In the folder "target" inside our current project, a `Dat250TweetSimple.war` file should have been created.
-This is the file that we will deploy in our GlassFish server.
+and in `target` folder inside our current project, a `Dat250TweetSimple.war` file should have been created. This is the file that we will deploy to the GlassFish application server.
 
-### Deploying the project
+#### Deploying
 
-Before deploying our project, we need to previously start both the application and the database servers.
-In another terminal, we will navigate to `C:\glassfish4\bin`.
+Before deploying the application both the application and the database server need to be started.  
 
-For starting the application server we will run the command:
+1. Navigate to `C:\glassfish4\bin` and start the server by executing the command:
 
-`$  asadmin start-domain` 
+   `$  asadmin start-domain`
 
-![There was an error with the image](https://i.imgur.com/dLgFX3V.png "Start domain") 
+![There was an error with the image](https://i.imgur.com/dLgFX3V.png "Start domain")
 
-To be sure that nothing is deployed already we will check with the command:
+2. Check that no applications are currently deployed using the command:
 
-`$  asadmin list-applications` 
+`$  asadmin list-applications`
 
-The result should be:
+The output should be similar to
 
-> Nothing to list.
+```
+Nothing to list.
+No applications are deployed to this target server.
+Command list-applications executed successfully.
+```
 
-> No applications are deployed to this target server.
-
-> Command list-applications executed successfully.
-
-If some project is listed, we will run
+3. If some application is listed run
 
 `$ asadmin undeploy project_name`
 
-We also need to start the database server before deploying our project. For that we will run:
+4. Start the database server by running
 
-`$  asadmin start-database` 
+`$  asadmin start-database`
 
-The last outputs in the terminal should contain:
+The output in the terminal should contain
 
-> Starting database in the background.
-
-> Log redirected to C:\glassfish4\glassfish\databases\derby.log.
-
-> Command start-database executed successfully.
-
-Now we can proceed with the deployment. For it we need to specify where our .war file is. In the next command it is shown with the case we are showing:
+```
+Starting database in the background.
+Log redirected to C:\glassfish4\glassfish\databases\derby.log.
+Command start-database executed successfully.
+```
+5. Deploy the application using
 
 `$ asadmin deploy C:\Users\Alex\Documents\Dat250TweetSimple\target\Dat250TweetSimple.war`
 
-> Application deployed with name Dat250TweetSimple.
+```
+Application deployed with name Dat250TweetSimple.
+Command deploy executed successfully.
+```
 
-> Command deploy executed successfully.
+If no errors occur, the application is ready to be tested by opening a browser at  http://localhost:8080/Dat250TweetSimple/.
 
-If no errors appear, we will have our application ready to be tested. Open the browser and go to the url: `http://localhost:8080/Dat250TweetSimple/`. We should see an empty form where we can write the Author and the Message and send it. If we try to write and send elements we will see that they are stored and displayed inmediatly. In the next picture there is an example of three tweets sent.
+The result should be an empty form where you can write the *Author* and the *Message* and a button that can be used to publish the tweet. Try sending a couple of tweets. The figure below show the result of sending three tweets.
 
 ![There was an error with the image](https://i.imgur.com/y0LFJk9.png "Example three tweets")
 
-To undeploy the application run the next command:
+#### Undeploying
+
+To undeploy the application run the command:
 
 `$ asadmin undeploy Dat250TweetSimple`
 
-> Command undeploy executed successfully.
+```
+Command undeploy executed successfully.
+```
 
-If we list the applications deployed with the command showed above (asadmin list-applications), the application should have been succesfully undeployed.
+If we list the applications deployed with the command showed above (asadmin list-applications), the application should have been successfully undeployed.
 
-Finally we can shutdown the database and the server by running:
+Finally, we can shutdown the database and the server by running
 
 `$ asadmin stop-database`
 
-> Mon Jun 04 15:47:23 CEST 2018 : Conexi¾n obtenida para el host: 0.0.0.0, n·mero de puerto 1527.
-
-> Mon Jun 04 15:47:24 CEST 2018 : Servidor de red Apache Derby: cierre de 10.10.2.0 - (1582446)
-
-> Command stop-database executed successfully.
+```
+Mon Jun 04 15:47:23 CEST 2018 : Conexi¾n obtenida para el host: 0.0.0.0, n·mero de puerto 1527.
+Mon Jun 04 15:47:24 CEST 2018 : Servidor de red Apache Derby: cierre de 10.10.2.0 - (1582446)
+Command stop-database executed successfully.
+```
 
 `$ asadmin stop-domain`
- 
-> Waiting for the domain to stop .
 
-> Command stop-domain executed successfully.
+```
+Waiting for the domain to stop .
+Command stop-domain executed successfully.
+```
 
 ## Eclipse IDE
 
 In our Eclipse we need to import the project. File / import / Existing project into Workspace and we launch our project.
 
-We need to configure GlassFish to allow us to deploy the project from Eclipse. 
+We need to configure GlassFish to allow us to deploy the project from Eclipse.
 
-First we need to activate the Server tab. Go to "Window" > "Show View" > "Other..." > "Server" > "Server". 
+First we need to activate the Server tab. Go to "Window" > "Show View" > "Other..." > "Server" > "Server".
 
 In this tab, we will select "No servers are available. Click the link to create a new server..."
 Oracle / GlassFish Tools and Next (this could take some time), accept the terms and Finish (after this again could take some time to finish the installation of GlassFish tools, check the Progress tab).
@@ -121,7 +131,7 @@ Once we press Finish, GlassFish will be ready.
 
 Before deploying, we need to run the database server. For that we will open a terminal and navigate to the bin folder inside GlassFish, and run the command:
 
-`$  asadmin start-database` 
+`$  asadmin start-database`
 
 The last outputs in the terminal should contain:
 
