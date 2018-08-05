@@ -1,20 +1,22 @@
-In this section it will be described how to create a Java EE application from scratch. The idea is to get a similar verion of the Advanced example showed previously [here](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
+The instructions below shows how to create a Java EE application from scratch in the Eclipse IDE. The idea is to obtain an application similar to the [advanced tweet application example]((https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
 
-In Eclipse IDE, go to "File" > "New" > "Maven project".
+1. Go to *File* > *New* > *Maven project*.
 
-Go to Next in the first window.
+2. Go to Next in the first window and choose the `org.apache.maven.archetypes` with Artifact Id `maven-archetype-webapp` and press *Next*.
 
-Choose the "org.apache.maven.archetypes" with Artifact Id "maven-archetype-webapp" and press Next.
-
-For the next information use the one provided in the picture below, then press Finish:
+3. Use the information provided in the figure below, then press *Finish*:
 
 ![There was an error with the image](https://i.imgur.com/0gokcWh.png "Specify Archetype parameters")
 
 We need to change some parts of the configuration properties to get an up-to-date application:
 
-1. Right click in the project, and go to "Properties". Go to"Java Compiler" and deselect the "Enable project specific settings". Click in Configure Workspace Settings... and verify that the "Compiler compliance level" is set to 1.8. Apply and close the changes, and press Yes if you are asked to build the project.
+1. Right click in the project, and go to *Properties*.
 
-2. The web.xml version created needs to be updated. Go to src/main/webapp/WEB-INF, open the web.xml and sustitute the content with this:
+2. Go to *Java Compiler* and deselect the "Enable project specific settings". Click in *Configure Workspace Settings...* and verify that the *Compiler compliance level* is set to 1.8.
+
+3. Apply and close the changes, and press *Yes* if you are asked to build the project.
+
+4. The `web.xml` file created needs to be updated. Go to `src/main/webapp/WEB-INF`, open the `web.xml` and substitute the content with
 
 ```XML
 <web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -26,7 +28,7 @@ We need to change some parts of the configuration properties to get an up-to-dat
 
 ```
 
-3. We need to include the dependencies in the pom.xml file. We can include all the dependencies used in the Advanced example. The dependencies that must be included between the `<dependencies> HERE </dependencies>` tags are listed below:
+5. We need to include dependencies in the `pom.xml` file. We include all the dependencies used in the Advanced example. The dependencies that must be included between the `<dependencies> HERE </dependencies>` tags are listed below
 ```XML
 	<!-- Needed to build web applications with request/response workflow -->
 	<dependency>
@@ -84,7 +86,7 @@ We need to change some parts of the configuration properties to get an up-to-dat
 	</dependency>
 ```
 
-4. In the pom.xml again, just below the `<finalName>...</finalName>`tag, and inside the `<build></build>`tag, we need to add the maven compiler plugin configuration. The final result should be:
+6. In the `pom.xml` file again, just below the `<finalName>...</finalName>`tag, and inside the `<build></build>`tag, we need to add the maven compiler plugin configuration. The final result should be
 
 ```XML
 <build>
@@ -104,36 +106,33 @@ We need to change some parts of the configuration properties to get an up-to-dat
 	</pluginManagement>
 </build>
 ```
-5. We need to update the "org.eclipse.wst.common.project.facet.core.xml" file inside the .settings folder in our workspace, where our application has been created. Navigate to it with the files explorer. In this example I will navigate to:
+5. We need to update the `org.eclipse.wst.common.project.facet.core.xml` file inside the `.settings` folder in our workspace, where our application has been created. Navigate to it with the file explorer. In this example
 
-> C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\fromscratch\ .settings 
+> C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\fromscratch\ .settings
 
-If you do not know how to see where your project is located, right click in the project, "Properties" and in the "Resource" tab the Location is showed. Picture below shows this:
+If you do not know how to see where your project is located, right click in the project, *Properties* and in the *Resource* tab the *Location* is shown as illustrated in the figure below.
 
 
 ![There was an error with the image](https://i.imgur.com/y7MEEd3.png "Project location")
 
-Open the file mentioned above, and modify the "jst.web" property from version "2.3" to "3.1" and "java" from "1.5" to "1.8". Picture below shows the result:
+6. Open the file, and modify the `jst.web` property from version `2.3` to `3.1` and `java` from `1.5` to `1.8` as shown in the figure below
 
 ![There was an error with the image](https://i.imgur.com/goEMiA5.png "Jst Web version")
 
-Save the changes, Refresh the project and  go to "Project" > "Clean..." and Clean the project.
+7. Save the changes, *Refresh* the project and  go to *Project > Clean...* and clean the project.
 
-Right click in the project, "Properties", "Project Facets" and verify that Dynamic Web Module and Java are configured as showed in picture below:
+8. Right click in the project, *Properties*, *Project Facets* and verify that *Dynamic Web Module* and *Java* are configured as shown in the figure below
 
 ![There was an error with the image](https://i.imgur.com/cIrLbfU.png "Project Facets")
 
-6. Right click in the project, "Maven" > "Update Project..." and press OK.
+9. Right click in the project, *Maven > Update Project...* and press OK. There should not be any error marked now.
 
-There should not be any error marked now.
+10. Check that the project compiles without errors. Right click in the project, *Run as > Maven build...*, in the *Goals* input text type `compile`, and *Run it*. Check the *BUILD SUCCESS* in the Console.
 
-7. Check that the project compiles without errors. Right click in the project, "Run as" > "Maven build...", in the "Goals" input text type "Compile", and Run it. Check the "BUILD SUCCESS" in the Console.
+11. Add the project to the server and run it. Try to deploy it with the *Add and Remove...* option in the server, wait for the server to be `[Started, Synchronized]` and check if the *Hello World* is shown in the browser (http://localhost:8080/fromscratch/).
 
-8. Now we should be able to add the project to the server and run it. Try to deploy it with the "Add and Remove..." option in the server, wait for the server to be "[Started, Synchronized]" and check if the Hello World is shown in the browser (http://localhost:8080/fromscratch/).
-
-From this point, the base is set for a project. Now try to build the advanced version of the Tweet examples by yourself.
-Things to take into account:
+From this point, the base of the project is et. Try to build the advanced version of the tweet examples by yourself. Things to take into account
 
 * The persistence.xml and the glassfish-resources.xml files need to be properly configured and located (use the projects provided as reference).
 
-* Remember to create the JMS resources in the Glassfish control panel to be able to use the JMS feature.
+* Remember to create the JMS resources in the GlassFish control panel to be able to use the JMS features.
