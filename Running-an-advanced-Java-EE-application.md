@@ -1,57 +1,56 @@
-In this page we will introduce an advanced version of Simple project showed [here](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application) using the Eclipse IDE.
+We consider an advanced version of the earlier simple tweet application project  [here](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application) using the Eclipse IDE.
 
-Clone the project from the "Dat250TweetAdvanced" repository.
+Start by importing the project into Eclipse using *File > Import ... > Existing project into Workspace*.  We do not need to configure the GlassFish server again since we already did it for the simple variant of the application.
 
-In our Eclipse we need to import the project. File / import / Existing project into Workspace and launch the project.
-We do not need to configure GlassFish again since we already did it for the sample case.
+This advanced example contains new features
 
-This advanced example contains new features, and some need to be previously configured:
+* The database will store now the content (message), the topic, and the author of a Tweet.
 
-* The Database will store now the content (message), the topic and the author of a Tweet.
+* A "Tweets" class has been created which is used to manage a list of wweets.
 
-* It has been created a "Tweets" class that will manage a List of Tweets.
+* A login page has been added.
 
-* It has been implemented a login page. This one is not real in the sense that there is not user credentials checking. The password field has not any format checking neither. The login has been implemented just to simulate a session. When the user "log in" the session will keep the username and password until the "logout" button is pressed. The username is used to identify the sender of the Tweet.
+The login page is not real in the sense that there is not user credentials checking. The password field has not any format checking neither. The login has been implemented just to simulate a session. When the user "log in", the session will keep the username and password until the "logout" button is pressed. The username is used to identify the sender of the the Tweets.
 
-* We have introduced two REST (GET) operations to show how it works. One for retrieve all tweets and the other to get one tweet (asked by id).
+* Two REST (GET) operations has been implemented proving a simple web service for the application. One for retrieving all tweets and one to get a single tweet (identified by an identifier).
 
-* There has been implemented a Java Message Service based on Topic. Apart from adding the tweets to the database, if the tweet is published in a topic called "dweet", it will be processed and sent (POST operation) to the [Dweet platform](http://dweet.io/). We will see further how to use it and check our tweets.
+* A topic relying on the Java Message Service based has been added. In addition, to storing  tweets in the database, the tweets are published to a topic called "dweet" which will be processed and sent (POST operation) to the [Dweet platform](http://dweet.io/).
 
 ## Configuring the JMS resources
 
-Start the server from the Servers tab in Eclipse.
+Start the server from the *Servers* tab in Eclipse.
 
 To be able to use JMS, we need first to create two resources in our GlassFish control panel:
 
 1. Connection Factory: Clients use connection factories to create the connections to the JMS provider.
 
-2. Destination Resource: Object (tipically a Queue or a Topic) to which the messages are addressed and sent, and from where the messages are received.
+2. Destination Resource: Administrated object (typically a Queue or a Topic) to which the messages are addressed and sent, and from where the messages are received.
 
-In our browser navigate to http://localhost:4848/common/index.jsf to open it (NOTE: Glassfish need to be up to be able to access to such panel).
+In a browser, navigate to http://localhost:4848/common/index.jsf to open it (**NOTE:** The GlassFish server needs to be up and running to access the administration panel).
 
-First, go to "Resources" > "JMS Resources" > "Connection Factories" and press "New...". Picture below shows the configuration properties to be set. Click OK after it.
+1. Go to *Resources* > *JMS Resources* > *Connection Factories* and press *New...*. The figure below shows how to configure the  properties of the connection factory. Click *OK*.
 
-![There was an error with the image](https://i.imgur.com/cM6WS0N.png "Connection Factory") 
+![There was an error with the image](https://i.imgur.com/cM6WS0N.png "Connection Factory")
 
-Second, in "Resources" > "JMS Resources" > "Destination Resources" press "New...". Configure it with the configuration provided in Picture below.
+2. Go to *Resources* > *JMS Resources* > *Destination Resources* press *New...*. Configure the JMS topic according to the properties shown in the figure below.
 
-![There was an error with the image](https://i.imgur.com/pisS3Bs.png "Destination Resource") 
+![There was an error with the image](https://i.imgur.com/pisS3Bs.png "Destination Resource")
 
-Restart the server to apply the new configuration.
+Restart the GlassFish server to apply the new configuration.
 
 ## Running the application
 
-Before running the application we will configure the Dweet thing name where each one will publish when using the "dweet" topic.
+Before running the application we will configure the Dweet thing name where tweets will be published via the *dweet* JMS topic.
 
-In the source code of the project, go to src/main/java/jms/ and open DweetConnection.java
+1. Go to `src/main/java/jms/` and open `DweetConnection.java`. The "thingName" attribute is where the content will be published.
 
-The "thingName" attribute is where the content will be published. Choose a name, change the attribute and save (Note that publications are public, so if more than one people publishes in the same thing it will affect the rest). For the example I will use "dat250" as name. 
+2. Choose a name, change the attribute and save (Note that publications are public, so if more than one person publishes in the same thing, it will affect the rest). I For the example I will use "dat250" as name.
 
-With this properties configured, the application should be ready to be deployed. With the server started, add the project to the server with the "Add and Remove..." option that appears right clicking in the server.
+3. With the properties configured, the application is ready to be deployed. With the server started, add the project to the server with the *Add and Remove...* option that appears by right clicking in the server.
 
-In the browser navigate to the project (use the http://localhost:8080/Dat250TweetAdvanced/ url. **NOTE: Go always through this URL instead of going straight to the http://localhost:8080/Dat250TweetAdvanced/index.html page. It is necessary to pass the login page first**). 
+4. In the browser navigate to the project (use the http://localhost:8080/Dat250TweetAdvanced/ url. **NOTE: Go always through this URL instead of going straight to the http://localhost:8080/Dat250TweetAdvanced/index.html page. It is necessary to pass the login page first**).
 
-Introduce the username and password to go to the tweets panel. It is slightly different to the Simple version. Now the Author is recognised from the session and the fields we can fill are Message and Topic".
+5. Login by providing a username and password to go to the tweets panel. It is slightly different compared to the simple version. Now the *Author* is obtained from the session, and the fields that can be filled in are *Message* and *Topic*.
 
 Introduce a first tweet with the next information and send it:
 
@@ -59,7 +58,7 @@ Message: First Tweet.
 
 Topic: firsttopic.
 
-### Using Dweet platform
+### Using the Dweet platform
 
 Now introduce a second tweet with the next information and send the tweet.
 
@@ -67,43 +66,37 @@ Message: Second Tweet.
 
 Topic: dweet.
 
-If we navigate to the Console in Eclipse there should be some message similar to:
+If we navigate to the Console in Eclipse, there should be some message similar to:
 
-> Information: Sending tweet to dweet...
+```
+Information: Sending tweet to dweet...
+Information: {"User":"Alex","Message":"Second Tweet"}
+Information: {"this":"succeeded","by":"dweeting","the":"dweet","with":"thing":"dat250","created":"2018-06-04T15:29:03.157Z","content":{"User":"Alex","Message":"Second Tweet"},"transaction":"bca0fd34-60c8-4bec-aaed-ff63baaf3670"}}
+Information: Sending tweet to dweet...
+```
 
-> Information: {"User":"Alex","Message":"Second Tweet"}
-
-> Information: {"this":"succeeded","by":"dweeting","the":"dweet","with":"thing":"dat250","created":"2018-06-04T15:29:03.157Z","content":{"User":"Alex","Message":"Second Tweet"},"transaction":"bca0fd34-60c8-4bec-aaed-ff63baaf3670"}}
-
-> Information: Sending tweet to dweet...
-
-To verify that the tweet was truly sent to the dweet platform, navigate to https://dweet.io:443/get/dweets/for/dat250 in the browser. Remember to change "dat250" with the thing name provided in the DweetConnection class. Picture below shows how the result should look like.
+Verify that the tweet was indeed sent to the dweet platform by navigating to https://dweet.io:443/get/dweets/for/dat250 in the browser. Remember to replace *dat250* with the thing name provided in the *DweetConnection class*. The figure below shows what the output should look like.
 
 ![There was an error with the image](https://i.imgur.com/Xn9MDmp.png "Dweet get tweets")
 
-
 ### Testing REST operations
 
-As it was mentioned before, we have created two REST GET operations.
-The root path for every REST operation has been included in the web.xml file in src/main/webapp/WEB-INF/ directory.
+The application provides a simple REST web service that can be accessed via HTTP GET operations.
+The root path for every REST operation is specified in the `web.xml` file in `src/main/webapp/WEB-INF/ directory`.
 It can be found in the line:
 
 `<url-pattern>/rest/*</url-pattern>`
 
-The two GET operations have been defined in the TestRest.java class in src/main/java/rest.
+The two GET operations have been defined in the `TestRest.java` class in `src/main/java/rest`.
 
-To see the results in the browser we just need to navigate to:
+To access the REST web service, navigate to [http://localhost:8080/Dat250TweetAdvanced/rest/tweets](http://localhost:8080/Dat250TweetAdvanced/rest/tweets) for all tweets.
 
-[http://localhost:8080/Dat250TweetAdvanced/rest/tweets](http://localhost:8080/Dat250TweetAdvanced/rest/tweets) for all tweets.
-
-Result:
+which should give a result similar to
 
 ![There was an error with the image](https://i.imgur.com/vo0yUP3.png "REST GET tweets")
 
-[http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2](http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2) to get the tweet with ID = 2.
+and [http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2](http://localhost:8080/Dat250TweetAdvanced/rest/tweets/2) to get the tweet with identifier 2.
 
-Result:
+which should give a result similar to
 
 ![There was an error with the image](https://i.imgur.com/L1EDqbz.png "REST GET tweet ID = 2")
-
-**NOTE: To test the REST operations is not demanded to go through the login, only for the use of the application.**
