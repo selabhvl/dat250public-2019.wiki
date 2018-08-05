@@ -39,9 +39,9 @@ The figure below shows both the `glassfish-resources.xml` configuration and the 
 7. Press the *Test Connection* button to verify that the properties were properly set, then *Finish*.
 
 
-If we navigate through the new Database displayed, the tables for the simple Tweet applicaiton is located in `Dat250TweetSimple/Dat250TweetSimple/Schemas/ADMIN/Tables`.
+If we navigate through the new Database displayed, the tables for the simple Tweet application is located in `Dat250TweetSimple/Dat250TweetSimple/Schemas/ADMIN/Tables`.
 
-Right click in the *Dat250TweetSimple (Apache Derby...)* anc choose *Open SQL Scrapbook* which will open a window to that can be sed to run SQL commands againt the Derby database.
+Right click in the *Dat250TweetSimple (Apache Derby...)* anc choose *Open SQL Scrapbook* which will open a window to that can be sed to run SQL commands against the Derby database.
 
 The figure below shows the editor and the database views
 
@@ -53,7 +53,7 @@ The figure illustrates three commands
 
 2. one to add a row
 
-3. and one to tshow how the new element was added.
+3. and one to show how the new element was added.
 
 The figure below shows the commands and the outputs from the Eclipse SQL Results window.
 

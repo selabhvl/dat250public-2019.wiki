@@ -108,7 +108,7 @@ Command stop-domain executed successfully.
 
 ### Eclipse IDE
 
-To compile and deploy the application using Eclipse first import the application project into Eclipse using *File > Import... > Existing project into Workspace*.
+To compile and deploy the application using Eclipse first import the application project into Eclipse using *File > Import... > Existing project into Workspace* and choose *Project > Clean...*.
 
 Next, the GlassFish application server needs to be configured to deploy the application from Eclipse.
 
