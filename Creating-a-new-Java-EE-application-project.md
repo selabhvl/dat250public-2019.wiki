@@ -1,4 +1,4 @@
-The instructions below shows how to create a Java EE application from scratch in the Eclipse IDE. The idea is to obtain an application similar to the [advanced tweet application example]((https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
+The instructions below illustrates how to create a Java EE application from scratch in the Eclipse IDE. The idea is to obtain an application similar to the [advanced tweet application example]((https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication).
 
 1. Go to *File* > *New* > *Maven project*.
 
@@ -28,7 +28,7 @@ We need to change some parts of the configuration properties to get an up-to-dat
 
 ```
 
-5. We need to include dependencies in the `pom.xml` file. We include all the dependencies used in the Advanced example. The dependencies that must be included between the `<dependencies> HERE </dependencies>` tags are listed below
+5. We need to include dependencies in the `pom.xml` file. We include all the dependencies also used in the advanced tweet application example. The dependencies that must be included between the `<dependencies> HERE </dependencies>` tags are listed below
 ```XML
 	<!-- Needed to build web applications with request/response workflow -->
 	<dependency>
@@ -106,12 +106,11 @@ We need to change some parts of the configuration properties to get an up-to-dat
 	</pluginManagement>
 </build>
 ```
-5. We need to update the `org.eclipse.wst.common.project.facet.core.xml` file inside the `.settings` folder in our workspace, where our application has been created. Navigate to it with the file explorer. In this example
+5. We need to update the `org.eclipse.wst.common.project.facet.core.xml` file inside the `.settings` folder in the project folder where our application has been created. Navigate to it with the file explorer. In this example
 
 > C:\Users\Alex\Documents\Eclipses\EclipseDat250\eclipse\workspace\fromscratch\ .settings
 
 If you do not know how to see where your project is located, right click in the project, *Properties* and in the *Resource* tab the *Location* is shown as illustrated in the figure below.
-
 
 ![There was an error with the image](https://i.imgur.com/y7MEEd3.png "Project location")
 
@@ -119,7 +118,7 @@ If you do not know how to see where your project is located, right click in the 
 
 ![There was an error with the image](https://i.imgur.com/goEMiA5.png "Jst Web version")
 
-7. Save the changes, *Refresh* the project and  go to *Project > Clean...* and clean the project.
+7. Save the changes, *Refresh* the project and go to *Project > Clean...* and clean the project.
 
 8. Right click in the project, *Properties*, *Project Facets* and verify that *Dynamic Web Module* and *Java* are configured as shown in the figure below
 
@@ -129,10 +128,12 @@ If you do not know how to see where your project is located, right click in the 
 
 10. Check that the project compiles without errors. Right click in the project, *Run as > Maven build...*, in the *Goals* input text type `compile`, and *Run it*. Check the *BUILD SUCCESS* in the Console.
 
-11. Add the project to the server and run it. Try to deploy it with the *Add and Remove...* option in the server, wait for the server to be `[Started, Synchronized]` and check if the *Hello World* is shown in the browser (http://localhost:8080/fromscratch/).
+11. Add the project to the server and run it. Try to deploy it with the *Add and Remove...* option of the server, wait for the server to be `[Started, Synchronized]` and check if the *Hello World* is shown in the browser when navigating to http://localhost:8080/fromscratch/.
 
-From this point, the base of the project is et. Try to build the advanced version of the tweet examples by yourself. Things to take into account
+From this point, the base of the project is established.
 
-* The persistence.xml and the glassfish-resources.xml files need to be properly configured and located (use the projects provided as reference).
+Now try to build the advanced version of the tweet application example yourself. Things to take into account
+
+* The `persistence.xml` and the `glassfish-resources.xml` files need to be properly configured and located (use the projects provided as reference).
 
 * Remember to create the JMS resources in the GlassFish control panel to be able to use the JMS features.
