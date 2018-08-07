@@ -2,15 +2,15 @@ We consider an advanced version of the earlier simple tweet application project 
 
 Start by importing the project into Eclipse using *File > Import ... > Existing project into Workspace*.  We do not need to configure the GlassFish server again since we already did it for the simple variant of the application.
 
-This advanced example contains new features
+This advanced example contains additional features
 
 * The database will store now the content (message), the topic, and the author of a Tweet.
 
-* A "Tweets" class has been created which is used to manage a list of wweets.
+* A `Tweets` class has been created which is used to manage a list of tweets.
 
 * A login page has been added.
 
-The login page is not real in the sense that there is not user credentials checking. The password field has not any format checking neither. The login has been implemented just to simulate a session. When the user "log in", the session will keep the username and password until the "logout" button is pressed. The username is used to identify the sender of the the Tweets.
+The login page is not real in the sense that there is no user credentials checking. The password field has not any format checking neither. The login has been implemented just to simulate a session. When the user "log in", the session will keep the username and password until the "logout" button is pressed. The username is used to identify the sender of the the Tweets.
 
 * Two REST (GET) operations has been implemented proving a simple web service for the application. One for retrieving all tweets and one to get a single tweet (identified by an identifier).
 
