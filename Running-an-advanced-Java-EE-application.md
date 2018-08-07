@@ -38,6 +38,12 @@ In a browser, navigate to http://localhost:4848/common/index.jsf to open it (**N
 
 Restart the GlassFish server to apply the new configuration.
 
+The JMS resources can also be created via the asadmin commandline interface Using
+
+`asadmin create-jms-resource --restype javax.jms.ConnectionFactory --description "Advanced Tweet app" jms/dat250/ConnectionFactory`
+
+`asadmin create-jms-resource --restype javax.jms.Topic --property Name=dat250Topic jms/dat250/Topic`
+
 ## Running the application
 
 Before running the application we will configure the Dweet thing name where tweets will be published via the *dweet* JMS topic.
