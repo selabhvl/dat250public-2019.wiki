@@ -1,9 +1,9 @@
-### Debugging
+### Debugging in Eclipse
 
-Debugging allows you to run a program interactively while watching the source code and the variables during the execution.
+Debugging allows you to run a program interactively and inspect its state during the execution.
 
-To debug our application right click in the GlassFish4 server (in the Servers tab) and press "Debug".
-If our application is already running, we can either stop the server and debug it, or press "Restart and Debug" instead.
+To debug an application right click in the `GlassFish4` server (in the Servers tab) and press *Debug*.
+If the application / server is already running you can either stop the server and then choose *Debug*, or use *Restart in Debug*
 
 ### Database connection and inspection
 

@@ -128,7 +128,9 @@ JDK: C:\Program Files\Java\jdk1.8.0_161
 7. Press *Next*, and leave the fields with the default configuration, except the checkbox *Use JAR archives for deployment* that needs to be marked.
 8. Press *Finish* and GlassFish is ready.
 
-Before deploying, we need to run the database server
+If you encounter problem installing the GlassFish Tools in Eclipse, then goto `Help > Install New Software...` and add the glassfish update site: http://download.eclipse.org/glassfish-tools/1.0.0/repository and install the GlassFish tool this way.
+
+Before deploying the simple tweet application, we need to run the database server
 
 `$  asadmin start-database`
 
