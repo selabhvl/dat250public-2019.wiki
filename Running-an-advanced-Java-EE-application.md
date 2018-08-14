@@ -81,7 +81,7 @@ Information: {"this":"succeeded","by":"dweeting","the":"dweet","with":"thing":"d
 Information: Sending tweet to dweet...
 ```
 
-Verify that the tweet was indeed sent to the dweet platform by navigating to https://dweet.io:443/get/dweets/for/dat250 in the browser. Remember to replace *dat250* with the thing name provided in the *DweetConnection class*. The figure below shows what the output should look like.
+Verify that the tweet was indeed sent to the dweet platform by navigating to [https://dweet.io:443/get/dweets/for/dat250](https://dweet.io:443/get/dweets/for/dat250) or to [https://dweet.io/follow/dat250](https://dweet.io/follow/dat250) in the browser. Remember to replace *dat250* with the thing name provided in the *DweetConnection class*. The figure below shows what the output should look like.
 
 ![There was an error with the image](https://i.imgur.com/Xn9MDmp.png "Dweet get tweets")
 
