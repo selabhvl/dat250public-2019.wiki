@@ -14,7 +14,7 @@ Following the links above gives more information on how to install the software 
 Projects and tutorials for testing and validating the Java EE installation
 
 1. [Simple Java EE project and application to compile and run](https://github.com/selabhvl/dat250public/wiki/Running-a-simple-Java-EE-application)
-2. [Advanced Java EE project and application to compile and run](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-Aplication)
+2. [Advanced Java EE project and application to compile and run](https://github.com/selabhvl/dat250public/wiki/Running-an-advanced-Java-EE-application)
 3. [Database inspection and application debugging](https://github.com/selabhvl/dat250public/wiki/Debug-and-Database-inspection-in-Eclipse)
 4. [Creating a new Java EE application](https://github.com/selabhvl/dat250public/wiki/Creating-a-new-Java-EE-application-project)
 
