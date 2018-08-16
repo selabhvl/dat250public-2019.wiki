@@ -26,7 +26,9 @@ The Eclipse project is now created, but there are some properties that need to b
 
 ![There was an error with the image](https://i.imgur.com/JkLohuE.png "Changing the Java Compiler version")
 3. Refresh the project by right click and selecting *Maven > Update project...*, verify that the project is marked and press *OK*.
+
 4. When the update finishes, right click on the project and select, Run as > Maven build...* and in the *Goals* input type `compile`.
+
 5. Verify that the compilation success in the Console. The output should be similar to:
 
 > [INFO] Scanning for projects...
