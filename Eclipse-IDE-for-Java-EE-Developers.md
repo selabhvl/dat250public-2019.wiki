@@ -25,6 +25,7 @@ The Eclipse project is now created, but there are some properties that need to b
 2. In the *Java Compiler* tab, deselect the option *Use compliance from execution 'J2SE-1.5' on the 'Java Build Path'* and change the version to 1.8 as illustrated in the figure below
 
 ![There was an error with the image](https://i.imgur.com/JkLohuE.png "Changing the Java Compiler version")
+
 3. Refresh the project by right click and selecting *Maven > Update project...*, verify that the project is marked and press *OK*.
 
 4. When the update finishes, right click on the project and select, Run as > Maven build...* and in the *Goals* input type `compile`.
