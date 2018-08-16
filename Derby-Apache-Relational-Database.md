@@ -45,7 +45,7 @@ In this subsection we will create a database, then a table and then perform a co
 * Check that the table has been created (we will see some others that are automatically created when the database is created) `show tables;` We can see that the table has been created in the schema `APP`.
 * Now we will insert a row and then display the table: `INSERT INTO FIRSTDAT250TABLE VALUES (1,'Hello DAT250');` It should prompt "1 rows inserted/updated/deleted".
 * Check that the row is truly inserted by doing `SELECT * FROM FIRSTDAT250TABLE;` .
-* Exit the tool running `exit`; .
+* Exit the tool running `exit;` .
  
 Next picture shows the steps described. The commands have been highlighted with green lines.
 
