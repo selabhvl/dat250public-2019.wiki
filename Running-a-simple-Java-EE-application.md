@@ -112,7 +112,7 @@ To compile and deploy the application using Eclipse first import the application
 
 Next, the GlassFish application server needs to be configured to deploy the application from Eclipse.
 
-1. Activate the *Server* tab by going to *Window > Show View > Other... > Server > Server*.
+1. Activate the *Server* tab by going to *Window > Show View > Other... > Server > Servers*.
 2. Select *No servers are available. Click the link to create a new server...*,
 *Oracle / GlassFish Tools* and *Next* (this could take some time), accept the terms and *Finish*. It may take some time to finish the installation of GlassFish tools, check the Progress tab.
 3. Restart Eclipse to apply the installation.
