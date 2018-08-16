@@ -15,7 +15,7 @@ The first step is to compile the project.
 
 1. Open a command prompt/terminal and navigate to the folder where the pom.xml file is located.
 
-2. Ru the maven command to compile and generate the `.war` file for the application:
+2. Run the maven command to compile and generate the `.war` file for the application:
 
   `$  mvn install`
 
