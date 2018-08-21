@@ -27,10 +27,10 @@ To inspect the database you first need to setup a database connection
 
 > C:\glassfish4\javadb\lib
 
-**Note:** if the Driver file is already created, choose *Edit JAR/Zip* to congigure the path where our derby plugin should be located. File should be derbyclient.jar
+**Note:** if the Driver file is already created, choose *Edit JAR/Zip* to configure the path where our derby plugin should be located. File should be derbyclient.jar
 
 6. Now you need to fill the properties set in the `glassfish-resources.xml` file inside our project in the *general* tab.
-The file is located in `src/main/webbapp/WEB_INF/``.
+The file is located in `src/main/webbapp/WEB_INF/`.
 
 The figure below shows both the `glassfish-resources.xml` configuration and the last step to setup the database connection.
 
