@@ -23,9 +23,9 @@ Set the environment variables `DERBY_HOME` and `PATH` in `~/.profile` as explain
 
 To check if the system is recognizing that Derby is installed, navigate to the javadb folder (if the environment variable is set we can run the command directly) and run the `sysinfo` command:
 
-`$  cd C:\glassfish4\javadb\bin`
+`cd C:\glassfish4\javadb\bin`
 
-`$  sysinfo`
+`sysinfo`
 
 And the console should look similar to
 
