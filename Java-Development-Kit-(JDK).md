@@ -27,7 +27,7 @@ We need also to update the `PATH` variable. Click edit and new to add `%JAVA_HOM
 
 Open a new command prompt and run the following commands:
 
-`$  java -version`
+`java -version`
 
 > java version "1.8.0_161"
 
@@ -36,7 +36,7 @@ Open a new command prompt and run the following commands:
 > Java HotSpot(TM) Client VM (build 25.161-b12, mixed mode, sharing)
 
 
-`$  javac -version`
+`javac -version`
 
 > javac 1.8.0_161
 
@@ -64,13 +64,13 @@ Go to a terminal and type `java -version`. It should show a result similar to
 
 In Mac OSX 10.5 or later, Apple recommends to set the `$JAVA_HOME` variable to `/usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`. To do this, run following command in a terminal to start the nano editor:
 
-`$  nano .bash_profile`
+`nano .bash_profile`
 
 Add the following line to the file: `export JAVA_HOME=$(/usr/libexec/java_home)`
 
-`$ source .bash_profile`
+`source .bash_profile`
 
-`$ echo $JAVA_HOME`
+`echo $JAVA_HOME`
 
 This should prompt something similar to
 
@@ -84,9 +84,9 @@ For older Mac OSX, the `/usr/libexec/java_home` does not exists, so, we should s
 
 Add the following (or similar) line to the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home`
 
-`$  source .bash_profile`
+`source .bash_profile`
 
-`$  echo $JAVA_HOME`
+`echo $JAVA_HOME`
 
 The output should be similar to
 
@@ -96,19 +96,19 @@ The output should be similar to
 
 Add the Oracle Java PPA to Apt with the following command:
 
-`$  sudo add-apt-repository ppa:webupd8team/java`
+`sudo add-apt-repository ppa:webupd8team/java`
 
 Next, update your Apt package database with the following command:
 
-`$  sudo apt-get update -y`
+`sudo apt-get update -y`
 
 Install the latest stable version of Oracle Java 8.
 
-`$  sudo apt-get install oracle-java8-installer`
+`sudo apt-get install oracle-java8-installer`
 
 Verify the Java version by running the following command:
 
-`$  java -version`
+`java -version`
 
 The output should be similar to
 
@@ -122,11 +122,11 @@ The last thing is to check that the `JAVA_HOME` environment variable is set and 
 
   1. Check the register path of the JDK:
 
-     `$  sudo update-alternatives --config java`
+     `sudo update-alternatives --config java`
 
   2. Copy the path and then open `/etc/environment` using `nano` or another text editor.
 
-     `$  sudo nano /etc/environment`
+     `sudo nano /etc/environment`
 
   3. At the end of this file, add the next line (**be sure to replace the path we copied before**).
 
@@ -134,8 +134,8 @@ The last thing is to check that the `JAVA_HOME` environment variable is set and 
 
   4. Save the file, close it and reload it.
 
-     `$  source /etc/environment`
+     `source /etc/environment`
 
   5. Check that the environment variable has been correctly established:
 
-     `$  echo $JAVA_HOME`
+     `echo $JAVA_HOME`
