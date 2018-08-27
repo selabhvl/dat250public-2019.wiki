@@ -14,7 +14,7 @@ Follow the steps to get the installation completed. The installation includes a 
 
 There are several ways to install Git on Mac OS. The easiest is to install the Xcode Command Line Tools. On Mavericks (10.9) or above you can do this simply by trying to run git from a terminal
 
-`$ git --version`
+`git --version`
 
 If you do not already have git installed, you will be prompted to install it.
 
@@ -22,17 +22,17 @@ If you do not already have git installed, you will be prompted to install it.
 
 The easiest way of getting `git` installed is by using Ubuntu's default repositories.  It is recommended to have the most up-to-date version. Run the following command in a console:
 
-`$  sudo apt-get update`
+`sudo apt-get update`
 
 You can now download and install the git client using:
 
-`$ sudo apt-get install git `
+`sudo apt-get install git `
 
 ### Testing the installation
 
 To test the installation execute the following command in a shell/terminal (Git bash on Windows)
 
-`$ git --version`
+`git --version`
 
 This should result in output similar to
 
@@ -42,22 +42,22 @@ This should result in output similar to
 
 The next step is to configure git such that your name and email address will be embedded whenever you commit and push code to a git repository. This is done using the `git config` command
 
-`$  git config --global user.name "Your Name"`
+`git config --global user.name "Your Name"`
 
-`$  git config --global user.email "youremail@domain.com"`
+`git config --global user.email "youremail@domain.com"`
 
 If you want to list all your configured git settings use:
 
-`$  git config --list`
+`git config --list`
 
 We can also check what Git thinks a specific key’s value is using `git config <key>`. As an example, to see the value associated with the `user.name` key use
 
-`$ git config user.name`
+`git config user.name`
 
 ### Cloning the DAT250 repository
 
 As a final step clone the dat250public git repository to your machine using
 
-`$ git clone https://github.com/selabhvl/dat250public.git`
+`git clone https://github.com/selabhvl/dat250public.git`
 
 Later you may use either the installed git-client to pull changes to this repository or the Git plugin available in the Eclipse IDE.
