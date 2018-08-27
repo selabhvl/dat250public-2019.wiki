@@ -22,7 +22,7 @@ We also need to configure `M2_HOME` and `MAVEN_HOME` environment variables. The 
 
 Check that the installation was successful by running the following Maven command in the Windows terminal
 
-`$  mvn -version`
+`mvn -version`
 
 The result should look similar to
 
@@ -42,21 +42,21 @@ The result should look similar to
 
 Open a terminal and switch to the directory where the files were extracted and add the maven binaries to the path using
 
-`$  nano $HOME/.profile`
+`nano $HOME/.profile`
 
 and adding the following line
 
-`$  export PATH=$PATH:/opt/apache-maven/bin`
+`export PATH=$PATH:/opt/apache-maven/bin`
 
 Use *Ctrl+x* to *Save* and *Exit* from nano.
 
 To load the new set up run
 
-`$  bash`
+`bash`
 
 To test the new installation run
 
-`$ mvn -version`
+`mvn -version`
 
 You should get output similar to
 
@@ -81,7 +81,7 @@ Move the folder maven under the directory `/opt`
 
 Next, we will need to setup the environment variables such as `M2_HOME`, `M2`, `MAVEN_OPTS`, and `PATH`. We can do this by creating a `mavenenv.sh` file inside of the `/etc/profile.d/` directory.
 
-`$  sudo nano /etc/profile.d/mavenenv.sh`
+`sudo nano /etc/profile.d/mavenenv.sh`
 
 Add the following lines
 
@@ -91,13 +91,13 @@ Add the following lines
 
 Save and close the file, update its permissions, then load the environment variables with the following command:
 
-`$  sudo chmod +x /etc/profile.d/mavenenv.sh`
+`sudo chmod +x /etc/profile.d/mavenenv.sh`
 
-`$  sudo source /etc/profile.d/mavenenv.sh`
+`sudo source /etc/profile.d/mavenenv.sh`
 
 Once everything has been successfully configured, check the version of the Apache Maven.
 
-`$  mvn --version`
+`mvn --version`
 
 The output should be similar to
 
