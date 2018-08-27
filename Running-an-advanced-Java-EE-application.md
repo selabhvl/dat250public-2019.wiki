@@ -72,7 +72,7 @@ Message: Second Tweet.
 
 Topic: dweet.
 
-If we navigate to the Console in Eclipse, there should be some message similar to:
+If we navigate to the Server.log file in the GlassFish folder, there should be some message similar to:
 
 ```
 Information: Sending tweet to dweet...
