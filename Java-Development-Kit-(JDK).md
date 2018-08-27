@@ -80,7 +80,7 @@ This should prompt something similar to
 
 For older Mac OSX, the `/usr/libexec/java_home` does not exists, so, we should set `JAVA_HOME` directly to the installation path
 
-`$  nano .bash_profile`
+`nano .bash_profile`
 
 Add the following (or similar) line to the file: `export JAVA_HOME=/System/Library/Java/JavaVirtualMachines/1.8.0_131.jdk/Contents/Home`
 
