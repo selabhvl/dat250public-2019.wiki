@@ -27,15 +27,15 @@ Also, add this variable to `PATH`, as `%GLASSFISH_HOME%\bin`. The figures below 
 
 Update the `PATH` environment variable to include the bin folder of the GlassFish installation
 
-`$  export PATH=/opt/glassfish4/bin:$PATH`
+`export PATH=/opt/glassfish4/bin:$PATH`
 
 To update the current session:
 
-`$  source ~/.profile`
+`source ~/.profile`
 
 or
 
-`$  source ~/.bashrc`
+`source ~/.bashrc`
 
 Now GlassFish should be properly configured and we should be able to run commands.
 
@@ -43,7 +43,7 @@ Now GlassFish should be properly configured and we should be able to run command
 
 To run the GlassFish application server execute
 
- `$  asadmin start-domain`
+ `asadmin start-domain`
 
 The output should be similar to
 
@@ -65,7 +65,7 @@ Now the application server is up and running, and the administration console is 
 
 To stop the application server, execute the command
 
- `$ asadmin stop-domain`.
+ `asadmin stop-domain`.
 
 The result expected if the domain is successfully stoped is shown below
 
