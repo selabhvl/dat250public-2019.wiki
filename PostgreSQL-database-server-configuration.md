@@ -1,6 +1,6 @@
-So far we have learnt how to set up a local environment to work with a Java EE example using Derby as database.
-The rest of the course we will work with a remote PostgreSQL database. It will be necessary to do some changes which will be described in this page:
+So far we have learned how to set up a local environment to work with a Java EE example using Derby as the database server.
 
+In the rest of the course we will work with a remote PostgreSQL database. It will be necessary to do some changes as described below:
 
 * Running the `asadmin start-database` command is not required anymore.
 
