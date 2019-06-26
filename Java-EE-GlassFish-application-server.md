@@ -16,7 +16,7 @@ In the same way as you added the Java and Maven environment variables, add a `GL
 
 Also, add this variable to `PATH`, as `%GLASSFISH_HOME%\bin`. The figures below show how to add the environment variable.
 
-![There was an error with the image](https://i.imgur.com/Wsm3IrC.png "Creating Glasfish system variable")
+![There was an error with the image](https://i.imgur.com/JtNgm1b.png "Creating Glasfish system variable")
 
 ![There was an error with the image](https://i.imgur.com/OfMrCJG.png "Adding to the PATH")
 
