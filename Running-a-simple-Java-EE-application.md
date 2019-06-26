@@ -29,11 +29,11 @@ and in `target` folder inside our current project, a `Dat250TweetSimple.war` fil
 
 Before deploying the application both the application and the database server need to be started.  
 
-1. Navigate to `C:\glassfish4\bin` and start the server by executing the command:
+1. Navigate to `C:\glassfish5\bin` and start the server by executing the command:
 
    `$  asadmin start-domain`
 
-![There was an error with the image](https://i.imgur.com/dLgFX3V.png "Start domain")
+![There was an error with the image](https://i.imgur.com/deQZcr2.png "Start domain")
 
 2. Check that no applications are currently deployed using the command:
 
@@ -59,7 +59,7 @@ The output in the terminal should contain
 
 ```
 Starting database in the background.
-Log redirected to C:\glassfish4\glassfish\databases\derby.log.
+Log redirected to C:\glassfish5\glassfish\databases\derby.log.
 Command start-database executed successfully.
 ```
 5. Deploy the application using
@@ -121,7 +121,7 @@ Next, the GlassFish application server needs to be configured to deploy the appl
 6. Select *Next* and specify where Glassfish and JDK are located. In this example the URLs are
 
 ```
-GlassFish: C:\glassfish4
+GlassFish: C:\glassfish5
 JDK: C:\Program Files\Java\jdk1.8.0_161
 ```
 
@@ -138,7 +138,7 @@ The output should be similar to
 
 ```
 Starting database in the background.
-Log redirected to C:\glassfish4\glassfish\databases\derby.log.
+Log redirected to C:\glassfish5\glassfish\databases\derby.log.
 Command start-database executed successfully.
 ```
 
