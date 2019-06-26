@@ -2,7 +2,7 @@ GlassFish is the reference implementation of Java EE platform and as such suppor
 
 ### Download
 
-To obtain a consistent Java EE technology stack, we will not use the latest release of GlassFish (version 5). We will work with GlassFish 4 supporting Java EE 7, and the distribution can be found in [Oracle Java EE SDK Downloads](http://www.oracle.com/technetwork/java/javaee/downloads/java-archive-downloads-eesdk-419427.html#java_ee_sdk-7u3-oth-JPR). Specifically, download the `Java Platform, Enterprise Edition 7 SDK Update 3`.
+We will work with GlassFish 5 supporting Java EE 8, and the distribution can be found in [Eclipse Glassfish](https://projects.eclipse.org/projects/ee4j.glassfish/downloads) Downloads tab. Specifically, download the `Eclipse GlassFish 5.1.0`.
 
 ### Installation
 
@@ -10,9 +10,9 @@ For a more comfortable usage of GlassFish, we will create an environment variabl
 
 #### Windows
 
-**It is strongly recommended to decompress the GlassFish 4 file under C: directory**
+**It is strongly recommended to decompress the GlassFish 5 file under C: directory**
 
-In the same way as you added the Java and Maven environment variables, add a `GLASSFISH_HOME` variable and set the value to the path `C:\glassfish4`.
+In the same way as you added the Java and Maven environment variables, add a `GLASSFISH_HOME` variable and set the value to the path `C:\glassfish5`.
 
 Also, add this variable to `PATH`, as `%GLASSFISH_HOME%\bin`. The figures below show how to add the environment variable.
 
@@ -23,11 +23,11 @@ Also, add this variable to `PATH`, as `%GLASSFISH_HOME%\bin`. The figures below 
 
 ### Ubuntu Linux and MacOS
 
-**It is strongly recommended to decompress the GlassFish 4 file under `/opt` directory**
+**It is strongly recommended to decompress the GlassFish 5 file under `/opt` directory**
 
 Update the `PATH` environment variable to include the bin folder of the GlassFish installation
 
-`export PATH=/opt/glassfish4/bin:$PATH`
+`export PATH=/opt/glassfish5/bin:$PATH`
 
 To update the current session:
 
@@ -51,9 +51,9 @@ The output should be similar to
 
 >Successfully started the domain : domain1
 
->domain  Location: /opt/glassfish4/glassfish/domains/domain1
+>domain  Location: /opt/glassfish5/glassfish/domains/domain1
 
->Log File: /opt/glassfish4/glassfish/domains/domain1/logs/server.log
+>Log File: /opt/glassfish5/glassfish/domains/domain1/logs/server.log
 
 >Admin Port: 4848
 
