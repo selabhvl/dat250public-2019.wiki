@@ -11,7 +11,7 @@ The `DERBY_HOME` environment variable should be set and point to the root direct
 
 The two figures below illustrate how to configure the environment variables `DERBY_HOME` and `PATH`
 
-![There was an error with the image](https://i.imgur.com/iBhwsJ8.png "Creating Derby environment variable")
+![There was an error with the image](https://i.imgur.com/NnYOq53.png "Creating Derby environment variable")
 
 ![There was an error with the image](https://i.imgur.com/ISvBC18.png "Adding to the PATH")
 
