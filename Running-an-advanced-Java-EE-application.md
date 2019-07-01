@@ -93,7 +93,7 @@ It can be found in the line:
 
 `<url-pattern>/rest/*</url-pattern>`
 
-The two GET operations have been defined in the `TestRest.java` class in `src/main/java/rest`.
+The two GET operations have been defined in the `RestService.java` class in `src/main/java/rest`.
 
 To access the REST web service, navigate to [http://localhost:8080/Dat250TweetAdvanced/rest/tweets](http://localhost:8080/Dat250TweetAdvanced/rest/tweets) for all tweets.
 
