@@ -2,6 +2,9 @@ These wiki-pages provides instructions on how to set up the software development
 
 The following steps need to be completed in prepration for the mandatory programming assignments related to the Development of Java Enterprise Edition (Java EE) applications.
 
+Note that you might face some configuration problems during the installation or testing the handled projects.
+In [Troubleshooting FAQs](https://github.com/selabhvl/dat250public/wiki/Troubleshooting-FAQs)  you can find a compendium with the most common problems/solutions. It is strongly recommended to notify the TAs if you face a new problem and find a solution for it. You might help the rest of students.
+
 1. [Install a Git Client](https://github.com/selabhvl/dat250public/wiki/Git) for accessing code and projects in repositories
 2. [Install the Java Development Kit (JDK)](https://github.com/selabhvl/dat250public/wiki/Java-Development-Kit-(JDK)) **Version 8**
 3. [Install the Maven tool](https://github.com/selabhvl/dat250public/wiki/Maven) for software project management
