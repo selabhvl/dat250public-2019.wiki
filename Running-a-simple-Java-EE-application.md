@@ -112,7 +112,9 @@ To compile and deploy the application using Eclipse first import the application
 
 Next, the GlassFish application server needs to be configured to deploy the application from Eclipse.
 
-1. Activate the *Server* tab by going to *Window > Show View > Other... > Server > Servers*.
+Note that if you encounter problem installing the GlassFish Tools in Eclipse following the next steps, then goto `Help > Install New Software...` and add the glassfish update site: http://download.eclipse.org/glassfish-tools/1.0.0/repository and install the GlassFish tool this way.
+
+1. Activate the *Server* tab by going to *Window > Show View > Other... > Server > Servers* or *Window > Show View > Server*.
 2. Select *No servers are available. Click the link to create a new server...*,
 *Oracle / GlassFish Tools* and *Next* (this could take some time), accept the terms and *Finish*. It may take some time to finish the installation of GlassFish tools, check the Progress tab.
 3. Restart Eclipse to apply the installation.
@@ -127,8 +129,6 @@ JDK: C:\Program Files\Java\jdk1.8.0_161
 
 7. Press *Next*, and leave the fields with the default configuration, except the checkbox *Use JAR archives for deployment* that needs to be marked.
 8. Press *Finish* and GlassFish is ready.
-
-If you encounter problem installing the GlassFish Tools in Eclipse, then goto `Help > Install New Software...` and add the glassfish update site: http://download.eclipse.org/glassfish-tools/1.0.0/repository and install the GlassFish tool this way.
 
 Before deploying the simple tweet application, we need to run the database server
 
