@@ -21,7 +21,7 @@ Create a new variable as shown in the picture below. **Be sure to set the value 
 
 ![There was an error with the image](https://i.imgur.com/Nrvn1Ra.png "Creating Java system variable")
 
-We need also to update the `PATH` variable. Click edit and new to add `%JAVA_HOME\bin` (see picture below).
+We need also to update the `PATH` variable. Click edit and new to add `%JAVA_HOME%\bin` (see picture below).
 
 ![There was an error with the image](https://i.imgur.com/8g2wn5y.png "Adding to the PATH")
 
