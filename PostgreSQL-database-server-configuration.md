@@ -25,7 +25,7 @@ In the rest of the course we will work with a remote PostgreSQL database. It wil
 http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 	<persistence-unit name="ExamplePU" transaction-type="JTA">
 	   	 <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
-		<jta-data-source>java:app/db_g2018_XX</jta-data-source>
+		<jta-data-source>java:app/db_g2019_XX</jta-data-source>
 	 	<class>name_of_entity_class</class>
 		<properties>
       		<property name="javax.persistence.schema-generation.database.action" value="create"/>
@@ -51,7 +51,7 @@ http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 		is-isolation-level-guaranteed="true"
 		lazy-connection-association="false" lazy-connection-enlistment="false"
 		match-connections="false" max-connection-usage-count="0"
-		max-pool-size="32" max-wait-time-in-millis="60000" name="post-gre-sql_db_g2018_XXPool"
+		max-pool-size="32" max-wait-time-in-millis="60000" name="post-gre-sql_db_g2019_XXPool"
 		non-transactional-connections="false" ping="false"
 		pool-resize-quantity="2" pooling="true"
 		res-type="javax.sql.DataSource" statement-cache-size="0"
