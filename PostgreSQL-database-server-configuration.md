@@ -9,9 +9,9 @@ In the rest of the course we will work with a remote PostgreSQL database. It wil
 * Similarly as we did with to see the Derby database in Eclipse, in the "Data Source Explorer" view, right click and "New...". To configure the new Driver, we will need to proceed as we did in the [Database inspection](https://github.com/selabhvl/dat250public/wiki/Debug-and-Database-inspection-in-Eclipse#database-connection-and-inspection). **In the step 5 of that tutorial, a driver must be set, we can find the PostgreSQL driver [in this link](https://jdbc.postgresql.org/download/postgresql-42.2.4.jre6.jar)**.
 
 * For each group to configure the database, the properties are (replace XX for the number of your group):
-   1. Database: db_g2018_XX
-   2. URL: jdbc:postgresql://data2.hib.no:5433/db_g2018_XX
-   3. User: g2018_XX
+   1. Database: db2019_gXX
+   2. URL: jdbc:postgresql://data2.hib.no:5433/db_g2019_XX
+   3. User: g2019_XX
    4. Password: Provided by the instructor to each group
 
 * The file persistence.xml need to be modified. Below there is an example of configuration:
@@ -60,13 +60,13 @@ http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 		validate-atmost-once-period-in-seconds="0" wrap-jdbc-objects="false">
 		<property name="serverName" value="data2.hib.no" />
 		<property name="portNumber" value="5433" />
-		<property name="databaseName" value="db_g2018_XX" />
-		<property name="User" value="g2018_XX" />
+		<property name="databaseName" value="db_g2019_XX" />
+		<property name="User" value="g2019_XX" />
 		<property name="Password" value="provided by the instructor" />
-		<property name="URL"  value="jdbc:postgresql://data2.hib.no:5433/db_g2018_XX" />
+		<property name="URL"  value="jdbc:postgresql://data2.hib.no:5433/db_g2019_XX" />
 		<property name="driverClass" value="org.postgresql.Driver" />
 	</jdbc-connection-pool>
-    <jdbc-resource enabled="true" jndi-name="java:app/db_g2018_XX" object-type="user" pool-name="post-gre-sql_db_g2018_XXPool"/>
+    <jdbc-resource enabled="true" jndi-name="java:app/db_g2019_XX" object-type="user" pool-name="post-gre-sql_db_g2019_XXPool"/>
 </resources>
 ```
 * The dependency of PostgreSQL must be set in the pom.xml:
