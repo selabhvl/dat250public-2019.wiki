@@ -25,7 +25,7 @@ In the rest of the course we will work with a remote PostgreSQL database. It wil
 http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 	<persistence-unit name="ExamplePU" transaction-type="JTA">
 	   	 <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
-		<jta-data-source>java:app/db_g2019_XX</jta-data-source>
+		<jta-data-source>java:app/db2019_gXX</jta-data-source>
 	 	<class>name_of_entity_class</class>
 		<properties>
       		<property name="javax.persistence.schema-generation.database.action" value="create"/>
@@ -51,7 +51,7 @@ http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 		is-isolation-level-guaranteed="true"
 		lazy-connection-association="false" lazy-connection-enlistment="false"
 		match-connections="false" max-connection-usage-count="0"
-		max-pool-size="32" max-wait-time-in-millis="60000" name="post-gre-sql_db_g2019_XXPool"
+		max-pool-size="32" max-wait-time-in-millis="60000" name="post-gre-sql_db2019_gXXPool"
 		non-transactional-connections="false" ping="false"
 		pool-resize-quantity="2" pooling="true"
 		res-type="javax.sql.DataSource" statement-cache-size="0"
@@ -60,13 +60,13 @@ http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 		validate-atmost-once-period-in-seconds="0" wrap-jdbc-objects="false">
 		<property name="serverName" value="data2.hib.no" />
 		<property name="portNumber" value="5433" />
-		<property name="databaseName" value="db_g2019_XX" />
+		<property name="databaseName" value="db2019_gXX" />
 		<property name="User" value="g2019_XX" />
 		<property name="Password" value="provided by the instructor" />
-		<property name="URL"  value="jdbc:postgresql://data2.hib.no:5433/db_g2019_XX" />
+		<property name="URL"  value="jdbc:postgresql://data2.hib.no:5433/db2019_gXX" />
 		<property name="driverClass" value="org.postgresql.Driver" />
 	</jdbc-connection-pool>
-    <jdbc-resource enabled="true" jndi-name="java:app/db_g2019_XX" object-type="user" pool-name="post-gre-sql_db_g2019_XXPool"/>
+    <jdbc-resource enabled="true" jndi-name="java:app/db2019_gXX" object-type="user" pool-name="post-gre-sql_db2019_gXXPool"/>
 </resources>
 ```
 * The dependency of PostgreSQL must be set in the pom.xml:
