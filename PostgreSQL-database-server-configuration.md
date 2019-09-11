@@ -10,7 +10,7 @@ In the rest of the course we will work with a remote PostgreSQL database. It wil
 
 * For each group to configure the database, the properties are (replace XX for the number of your group):
    1. Database: db2019_gXX
-   2. URL: jdbc:postgresql://data2.hib.no:5433/db_g2019_XX
+   2. URL: jdbc:postgresql://data2.hib.no:5433/db2019_gXX
    3. User: g2019_XX
    4. Password: Provided by the instructor to each group
 
