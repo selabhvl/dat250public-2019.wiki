@@ -2,7 +2,7 @@
 
 Debugging allows you to run a program interactively and inspect its state during the execution.
 
-To debug an application right click in the `GlassFish4` server (in the Servers tab) and press *Debug*.
+To debug an application right click in the `GlassFish5` server (in the Servers tab) and press *Debug*.
 If the application / server is already running you can either stop the server and then choose *Debug*, or use *Restart in Debug*
 
 ### Database connection and inspection
@@ -25,7 +25,7 @@ To inspect the database you first need to setup a database connection
 
 5.  In the Jar List tab, navigate to the glassfish installation folder, and select the `derbyclient.jar` plugin inside the lib folder
 
-> C:\glassfish4\javadb\lib
+> C:\glassfish5\javadb\lib
 
 **Note:** if the Driver file is already created, choose *Edit JAR/Zip* to configure the path where our derby plugin should be located. File should be derbyclient.jar
 
